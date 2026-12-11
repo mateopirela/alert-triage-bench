@@ -1,0 +1,11 @@
+{
+  "claude-haiku-5-5":  {"name": "Claude Haiku 5.5",  "open": false, "size": null, "backend": "anthropic", "id": "claude-haiku-5-5",  "price": {"input": 0.10, "output": 0.50, "cache_write": 0.125, "cache_read": 0.01}},
+  "claude-sonnet-5-5": {"name": "Claude Sonnet 5.5", "open": false, "size": null, "backend": "anthropic", "id": "claude-sonnet-5-5", "price": {"input": 2.00, "output": 10.00, "cache_write": 2.50, "cache_read": 0.10}},
+  "claude-opus-5-5":   {"name": "Claude Opus 5.5",   "open": false, "size": null, "backend": "anthropic", "id": "claude-opus-5-5",   "price": {"input": 4.00, "output": 20.00, "cache_write": 5.00, "cache_read": 0.20}},
+  "ministral-3-8b":    {"name": "Ministral 3 8B",    "open": true, "size": "8B",   "backend": "bedrock", "id": "mistral.ministral-3-8b-instruct", "price": {"input": 0.15, "output": 0.15}},
+  "nemotron-nano-9b":  {"name": "Nemotron Nano 9B v2", "open": true, "size": "9B", "backend": "bedrock", "id": "nvidia.nemotron-nano-9b-v2", "price": {"input": 0.06, "output": 0.23}},
+  "gpt-oss-20b":       {"name": "gpt-oss-20b",       "open": true, "size": "21B",  "backend": "bedrock", "id": "openai.gpt-oss-20b-1:0", "price": {"input": 0.07, "output": 0.30}},
+  "qwen3-32b":         {"name": "Qwen3 32B",         "open": true, "size": "33B",  "backend": "bedrock", "id": "qwen.qwen3-32b-v1:0", "price": {"input": 0.15, "output": 0.60}},
+  "gpt-oss-120b":      {"name": "gpt-oss-120b",      "open": true, "size": "117B", "backend": "bedrock", "id": "openai.gpt-oss-120b-1:0", "price": {"input": 0.15, "output": 0.60}},
+  "deepseek-v3.2":     {"name": "DeepSeek V3.2",     "open": true, "size": "685B", "backend": "bedrock", "id": "deepseek.v3.2", "price": {"input": 0.62, "output": 1.85}}
+}

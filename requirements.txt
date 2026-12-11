@@ -1,0 +1,6 @@
+# `make reproduce` needs only matplotlib. The others are for asking models again.
+matplotlib>=3.8
+pytest>=8.0
+anthropic>=0.80   # Claude
+boto3>=1.40       # Amazon Bedrock
+openai>=1.50      # any OpenAI-compatible server

@@ -1,0 +1,1415 @@
+{
+ "alerts": 304,
+ "attacks": 101,
+ "benign": 203,
+ "kinds": {
+  "outside_attack_steps": 148,
+  "during": 55,
+  "web_scan": 21,
+  "dns_theft": 12,
+  "web_scan_error_log": 14,
+  "dns_scan": 1,
+  "service_probe": 12,
+  "privilege_escalation": 21,
+  "webshell_command": 7,
+  "password_cracking_cpu": 6,
+  "theft_service_stopped": 7
+ },
+ "networks": {
+  "fox": 51,
+  "harrison": 46,
+  "santos": 48,
+  "shaw": 41,
+  "wardbeck": 40,
+  "wheeler": 42,
+  "wilson": 36
+ },
+ "results": [
+  {
+   "model": "claude-opus-5-5",
+   "name": "Claude Opus 5.5",
+   "open": false,
+   "size": null,
+   "mode": "agent",
+   "tp": 95,
+   "fp": 0,
+   "fn": 6,
+   "tn": 203,
+   "no_verdict": 0,
+   "f1": 0.9693877551020408,
+   "precision": 1.0,
+   "attacks_missed": 0.0594059405940594,
+   "false_alarms": 0.0,
+   "accuracy": 0.9802631578947368,
+   "ci95": {
+    "f1": [
+     0.9424083769633508,
+     0.99
+    ],
+    "attacks_missed": [
+     0.019801980198019802,
+     0.10891089108910891
+    ],
+    "false_alarms": [
+     0.0,
+     0.0
+    ]
+   },
+   "usd_per_1000": 47.56831184210526,
+   "tokens_in": 11139.256578947368,
+   "tokens_out": 647.0065789473684,
+   "seconds_median": 7.0649999999999995,
+   "searches": 0.944078947368421,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 2,
+   "f1_without_refused": 0.9693877551020408,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 1.0,
+    "outside_attack_steps": 1.0,
+    "password_cracking_cpu": 0.8333333333333334,
+    "privilege_escalation": 1.0,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.2857142857142857,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.9693877551020408
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.9693877551020408
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 1.0
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.9285714285714286,
+    "harrison": 1.0,
+    "santos": 1.0,
+    "shaw": 0.9565217391304348,
+    "wardbeck": 0.9655172413793104,
+    "wheeler": 0.9629629629629629,
+    "wilson": 0.9655172413793104
+   },
+   "p_vs_best": 1.0
+  },
+  {
+   "model": "claude-opus-5-5",
+   "name": "Claude Opus 5.5",
+   "open": false,
+   "size": null,
+   "mode": "single",
+   "tp": 90,
+   "fp": 1,
+   "fn": 11,
+   "tn": 202,
+   "no_verdict": 4,
+   "f1": 0.9375,
+   "precision": 0.989010989010989,
+   "attacks_missed": 0.10891089108910891,
+   "false_alarms": 0.0049261083743842365,
+   "accuracy": 0.9605263157894737,
+   "ci95": {
+    "f1": [
+     0.8983957219251337,
+     0.9693877551020408
+    ],
+    "attacks_missed": [
+     0.04950495049504951,
+     0.1782178217821782
+    ],
+    "false_alarms": [
+     0.0,
+     0.014778325123152709
+    ]
+   },
+   "usd_per_1000": 20.917736842105263,
+   "tokens_in": 4026.1447368421054,
+   "tokens_out": 240.6578947368421,
+   "seconds_median": 2.955,
+   "searches": 0.0,
+   "cut_off": 0,
+   "refused": 4,
+   "repaired": 0,
+   "f1_without_refused": 0.9574468085106383,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 1.0,
+    "outside_attack_steps": 0.9932432432432432,
+    "password_cracking_cpu": 0.6666666666666666,
+    "privilege_escalation": 0.9523809523809523,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.14285714285714285,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 0.7142857142857143
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.9375
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.9424083769633508
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.9770114942528736
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.9285714285714286,
+    "harrison": 0.9285714285714286,
+    "santos": 0.9655172413793104,
+    "shaw": 0.9565217391304348,
+    "wardbeck": 0.9285714285714286,
+    "wheeler": 0.9230769230769231,
+    "wilson": 0.9333333333333333
+   },
+   "p_vs_best": 0.03125
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "name": "Claude Sonnet 5.5",
+   "open": false,
+   "size": null,
+   "mode": "agent",
+   "tp": 92,
+   "fp": 6,
+   "fn": 9,
+   "tn": 197,
+   "no_verdict": 0,
+   "f1": 0.9246231155778895,
+   "precision": 0.9387755102040817,
+   "attacks_missed": 0.0891089108910891,
+   "false_alarms": 0.029556650246305417,
+   "accuracy": 0.9506578947368421,
+   "ci95": {
+    "f1": [
+     0.8844221105527639,
+     0.96
+    ],
+    "attacks_missed": [
+     0.039603960396039604,
+     0.1485148514851485
+    ],
+    "false_alarms": [
+     0.009852216748768473,
+     0.054187192118226604
+    ]
+   },
+   "usd_per_1000": 14.910110526315789,
+   "tokens_in": 5175.0526315789475,
+   "tokens_out": 279.2730263157895,
+   "seconds_median": 2.62,
+   "searches": 0.08552631578947369,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 0,
+   "f1_without_refused": 0.9246231155778895,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 1.0,
+    "outside_attack_steps": 0.9594594594594594,
+    "password_cracking_cpu": 0.5,
+    "privilege_escalation": 1.0,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.14285714285714285,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.9246231155778895
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.9435897435897436
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.967032967032967
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.9285714285714286,
+    "harrison": 0.9655172413793104,
+    "santos": 1.0,
+    "shaw": 0.9090909090909091,
+    "wardbeck": 0.9285714285714286,
+    "wheeler": 0.9285714285714286,
+    "wilson": 0.8235294117647058
+   },
+   "p_vs_best": 0.00390625
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "name": "Claude Sonnet 5.5",
+   "open": false,
+   "size": null,
+   "mode": "single",
+   "tp": 93,
+   "fp": 8,
+   "fn": 8,
+   "tn": 195,
+   "no_verdict": 0,
+   "f1": 0.9207920792079208,
+   "precision": 0.9207920792079208,
+   "attacks_missed": 0.07920792079207921,
+   "false_alarms": 0.03940886699507389,
+   "accuracy": 0.9473684210526315,
+   "ci95": {
+    "f1": [
+     0.8780487804878049,
+     0.9556650246305419
+    ],
+    "attacks_missed": [
+     0.0297029702970297,
+     0.13861386138613863
+    ],
+    "false_alarms": [
+     0.014778325123152709,
+     0.06896551724137931
+    ]
+   },
+   "usd_per_1000": 9.462421052631578,
+   "tokens_in": 4026.1447368421054,
+   "tokens_out": 141.01315789473685,
+   "seconds_median": 1.5350000000000001,
+   "searches": 0.0,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 0,
+   "f1_without_refused": 0.9207920792079208,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 0.9818181818181818,
+    "outside_attack_steps": 0.9527027027027027,
+    "password_cracking_cpu": 0.6666666666666666,
+    "privilege_escalation": 1.0,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.14285714285714285,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.9207920792079208
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.93
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.9565217391304348
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.896551724137931,
+    "harrison": 0.9333333333333333,
+    "santos": 1.0,
+    "shaw": 0.8695652173913043,
+    "wardbeck": 0.9655172413793104,
+    "wheeler": 0.896551724137931,
+    "wilson": 0.875
+   },
+   "p_vs_best": 0.001953125
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "name": "Claude Haiku 5.5",
+   "open": false,
+   "size": null,
+   "mode": "single",
+   "tp": 92,
+   "fp": 18,
+   "fn": 9,
+   "tn": 185,
+   "no_verdict": 0,
+   "f1": 0.8720379146919431,
+   "precision": 0.8363636363636363,
+   "attacks_missed": 0.0891089108910891,
+   "false_alarms": 0.08866995073891626,
+   "accuracy": 0.9111842105263158,
+   "ci95": {
+    "f1": [
+     0.8252427184466019,
+     0.9134615384615384
+    ],
+    "attacks_missed": [
+     0.039603960396039604,
+     0.1485148514851485
+    ],
+    "false_alarms": [
+     0.054187192118226604,
+     0.12807881773399016
+    ]
+   },
+   "usd_per_1000": 0.6346703947368421,
+   "tokens_in": 4026.1447368421054,
+   "tokens_out": 464.1118421052632,
+   "seconds_median": 2.525,
+   "searches": 0.0,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 0,
+   "f1_without_refused": 0.8720379146919431,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 0.9454545454545454,
+    "outside_attack_steps": 0.8986486486486487,
+    "password_cracking_cpu": 0.5,
+    "privilege_escalation": 1.0,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.14285714285714285,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.8720379146919431
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.92
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.9072164948453608
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.896551724137931,
+    "harrison": 0.9032258064516129,
+    "santos": 0.967741935483871,
+    "shaw": 0.8695652173913043,
+    "wardbeck": 0.8666666666666667,
+    "wheeler": 0.8125,
+    "wilson": 0.8
+   },
+   "p_vs_best": 9.5367431640625e-07
+  },
+  {
+   "model": "gpt-oss-120b",
+   "name": "gpt-oss-120b",
+   "open": true,
+   "size": "117B",
+   "mode": "agent",
+   "tp": 87,
+   "fp": 14,
+   "fn": 14,
+   "tn": 189,
+   "no_verdict": 0,
+   "f1": 0.8613861386138614,
+   "precision": 0.8613861386138614,
+   "attacks_missed": 0.13861386138613863,
+   "false_alarms": 0.06896551724137931,
+   "accuracy": 0.9078947368421053,
+   "ci95": {
+    "f1": [
+     0.8082901554404145,
+     0.9064039408866995
+    ],
+    "attacks_missed": [
+     0.07920792079207921,
+     0.2079207920792079
+    ],
+    "false_alarms": [
+     0.03940886699507389,
+     0.10837438423645321
+    ]
+   },
+   "usd_per_1000": 1.8398309210526314,
+   "tokens_in": 10068.802631578947,
+   "tokens_out": 549.1842105263158,
+   "seconds_median": 5.27,
+   "searches": 1.2401315789473684,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 2,
+   "f1_without_refused": 0.8613861386138614,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 0.8333333333333334,
+    "during": 0.9818181818181818,
+    "outside_attack_steps": 0.9121621621621622,
+    "password_cracking_cpu": 0.0,
+    "privilege_escalation": 1.0,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.14285714285714285,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.8613861386138614
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.87
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.9148936170212766
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.8666666666666667,
+    "harrison": 0.8571428571428571,
+    "santos": 0.7878787878787878,
+    "shaw": 0.9090909090909091,
+    "wardbeck": 0.8666666666666667,
+    "wheeler": 0.8666666666666667,
+    "wilson": 0.896551724137931
+   },
+   "p_vs_best": 4.76837158203125e-07
+  },
+  {
+   "model": "deepseek-v3.2",
+   "name": "DeepSeek V3.2",
+   "open": true,
+   "size": "685B",
+   "mode": "agent",
+   "tp": 92,
+   "fp": 23,
+   "fn": 9,
+   "tn": 180,
+   "no_verdict": 0,
+   "f1": 0.8518518518518519,
+   "precision": 0.8,
+   "attacks_missed": 0.0891089108910891,
+   "false_alarms": 0.11330049261083744,
+   "accuracy": 0.8947368421052632,
+   "ci95": {
+    "f1": [
+     0.8054298642533937,
+     0.8962264150943396
+    ],
+    "attacks_missed": [
+     0.039603960396039604,
+     0.1485148514851485
+    ],
+    "false_alarms": [
+     0.07389162561576355,
+     0.15763546798029557
+    ]
+   },
+   "usd_per_1000": 37.799175526315786,
+   "tokens_in": 56768.79276315789,
+   "tokens_out": 1406.7697368421052,
+   "seconds_median": 65.68,
+   "searches": 6.167763157894737,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 2,
+   "f1_without_refused": 0.8518518518518519,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 0.8545454545454545,
+    "outside_attack_steps": 0.8986486486486487,
+    "password_cracking_cpu": 0.5,
+    "privilege_escalation": 0.9523809523809523,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.42857142857142855,
+    "web_scan": 1.0,
+    "web_scan_error_log": 0.9285714285714286,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.8518518518518519
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.863849765258216
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.8730964467005076
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.9333333333333333,
+    "harrison": 0.8823529411764706,
+    "santos": 0.8571428571428571,
+    "shaw": 0.7692307692307693,
+    "wardbeck": 0.896551724137931,
+    "wheeler": 0.7741935483870968,
+    "wilson": 0.8387096774193549
+   },
+   "p_vs_best": 2.1606683731079102e-07
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "name": "Claude Haiku 5.5",
+   "open": false,
+   "size": null,
+   "mode": "agent",
+   "tp": 92,
+   "fp": 24,
+   "fn": 9,
+   "tn": 179,
+   "no_verdict": 0,
+   "f1": 0.847926267281106,
+   "precision": 0.7931034482758621,
+   "attacks_missed": 0.0891089108910891,
+   "false_alarms": 0.11822660098522167,
+   "accuracy": 0.8914473684210527,
+   "ci95": {
+    "f1": [
+     0.7982062780269058,
+     0.892018779342723
+    ],
+    "attacks_missed": [
+     0.039603960396039604,
+     0.1485148514851485
+    ],
+    "false_alarms": [
+     0.07881773399014778,
+     0.16748768472906403
+    ]
+   },
+   "usd_per_1000": 1.5071021381578948,
+   "tokens_in": 13410.39802631579,
+   "tokens_out": 714.4901315789474,
+   "seconds_median": 3.99,
+   "searches": 1.5164473684210527,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 1,
+   "f1_without_refused": 0.847926267281106,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 0.9090909090909091,
+    "outside_attack_steps": 0.8716216216216216,
+    "password_cracking_cpu": 0.5,
+    "privilege_escalation": 1.0,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.14285714285714285,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.847926267281106
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.8888888888888888
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.88
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.8387096774193549,
+    "harrison": 0.8387096774193549,
+    "santos": 0.8484848484848485,
+    "shaw": 0.8148148148148148,
+    "wardbeck": 0.8484848484848485,
+    "wheeler": 0.8125,
+    "wilson": 0.9333333333333333
+   },
+   "p_vs_best": 1.4901161193847656e-08
+  },
+  {
+   "model": "gpt-oss-120b",
+   "name": "gpt-oss-120b",
+   "open": true,
+   "size": "117B",
+   "mode": "single",
+   "tp": 88,
+   "fp": 26,
+   "fn": 13,
+   "tn": 177,
+   "no_verdict": 0,
+   "f1": 0.8186046511627907,
+   "precision": 0.7719298245614035,
+   "attacks_missed": 0.12871287128712872,
+   "false_alarms": 0.12807881773399016,
+   "accuracy": 0.8717105263157895,
+   "ci95": {
+    "f1": [
+     0.7655502392344498,
+     0.8679245283018868
+    ],
+    "attacks_missed": [
+     0.06930693069306931,
+     0.19801980198019803
+    ],
+    "false_alarms": [
+     0.08374384236453201,
+     0.17733990147783252
+    ]
+   },
+   "usd_per_1000": 0.6490874999999999,
+   "tokens_in": 3099.9868421052633,
+   "tokens_out": 306.8157894736842,
+   "seconds_median": 4.02,
+   "searches": 0.0,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 0,
+   "f1_without_refused": 0.8186046511627907,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 0.9818181818181818,
+    "outside_attack_steps": 0.831081081081081,
+    "password_cracking_cpu": 0.16666666666666666,
+    "privilege_escalation": 0.9523809523809523,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.0,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.8186046511627907
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.8627450980392157
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.8656716417910447
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.9333333333333333,
+    "harrison": 0.7878787878787878,
+    "santos": 0.7878787878787878,
+    "shaw": 0.782608695652174,
+    "wardbeck": 0.8387096774193549,
+    "wheeler": 0.7222222222222222,
+    "wilson": 0.896551724137931
+   },
+   "p_vs_best": 2.0954757928848267e-09
+  },
+  {
+   "model": "deepseek-v3.2",
+   "name": "DeepSeek V3.2",
+   "open": true,
+   "size": "685B",
+   "mode": "single",
+   "tp": 88,
+   "fp": 27,
+   "fn": 13,
+   "tn": 176,
+   "no_verdict": 0,
+   "f1": 0.8148148148148148,
+   "precision": 0.7652173913043478,
+   "attacks_missed": 0.12871287128712872,
+   "false_alarms": 0.1330049261083744,
+   "accuracy": 0.868421052631579,
+   "ci95": {
+    "f1": [
+     0.7627906976744186,
+     0.867579908675799
+    ],
+    "attacks_missed": [
+     0.06930693069306931,
+     0.19801980198019803
+    ],
+    "false_alarms": [
+     0.08866995073891626,
+     0.18226600985221675
+    ]
+   },
+   "usd_per_1000": 2.0784142434210526,
+   "tokens_in": 3115.2105263157896,
+   "tokens_out": 79.45065789473684,
+   "seconds_median": 2.7800000000000002,
+   "searches": 0.0,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 0,
+   "f1_without_refused": 0.8148148148148148,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 0.8181818181818182,
+    "outside_attack_steps": 0.8851351351351351,
+    "password_cracking_cpu": 0.0,
+    "privilege_escalation": 0.9523809523809523,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.14285714285714285,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.8148148148148148
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.8301886792452831
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.8613861386138614
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.8,
+    "harrison": 0.8666666666666667,
+    "santos": 0.7428571428571429,
+    "shaw": 0.6666666666666666,
+    "wardbeck": 0.8666666666666667,
+    "wheeler": 0.8666666666666667,
+    "wilson": 0.896551724137931
+   },
+   "p_vs_best": 1.076841726899147e-09
+  },
+  {
+   "model": "gpt-oss-20b",
+   "name": "gpt-oss-20b",
+   "open": true,
+   "size": "21B",
+   "mode": "agent",
+   "tp": 81,
+   "fp": 38,
+   "fn": 20,
+   "tn": 165,
+   "no_verdict": 0,
+   "f1": 0.7363636363636363,
+   "precision": 0.680672268907563,
+   "attacks_missed": 0.19801980198019803,
+   "false_alarms": 0.18719211822660098,
+   "accuracy": 0.8092105263157895,
+   "ci95": {
+    "f1": [
+     0.6759259259259259,
+     0.7981220657276995
+    ],
+    "attacks_missed": [
+     0.1188118811881188,
+     0.2871287128712871
+    ],
+    "false_alarms": [
+     0.13793103448275862,
+     0.2413793103448276
+    ]
+   },
+   "usd_per_1000": 0.5142602302631579,
+   "tokens_in": 4745.667763157895,
+   "tokens_out": 606.8782894736842,
+   "seconds_median": 5.57,
+   "searches": 0.27960526315789475,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 4,
+   "f1_without_refused": 0.7363636363636363,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 0.9454545454545454,
+    "outside_attack_steps": 0.7635135135135135,
+    "password_cracking_cpu": 0.0,
+    "privilege_escalation": 0.6666666666666666,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.0,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.7363636363636363
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.7714285714285715
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.782608695652174
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.8275862068965517,
+    "harrison": 0.7096774193548387,
+    "santos": 0.7027027027027027,
+    "shaw": 0.75,
+    "wardbeck": 0.7272727272727273,
+    "wheeler": 0.6666666666666666,
+    "wilson": 0.8
+   },
+   "p_vs_best": 4.440892098500626e-16
+  },
+  {
+   "model": "gpt-oss-20b",
+   "name": "gpt-oss-20b",
+   "open": true,
+   "size": "21B",
+   "mode": "single",
+   "tp": 84,
+   "fp": 51,
+   "fn": 17,
+   "tn": 152,
+   "no_verdict": 0,
+   "f1": 0.711864406779661,
+   "precision": 0.6222222222222222,
+   "attacks_missed": 0.16831683168316833,
+   "false_alarms": 0.2512315270935961,
+   "accuracy": 0.7763157894736842,
+   "ci95": {
+    "f1": [
+     0.6532258064516129,
+     0.7665198237885462
+    ],
+    "attacks_missed": [
+     0.09900990099009901,
+     0.24752475247524752
+    ],
+    "false_alarms": [
+     0.1921182266009852,
+     0.31527093596059114
+    ]
+   },
+   "usd_per_1000": 0.3614461184210527,
+   "tokens_in": 3099.9868421052633,
+   "tokens_out": 481.49013157894734,
+   "seconds_median": 6.140000000000001,
+   "searches": 0.0,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 0,
+   "f1_without_refused": 0.711864406779661,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 0.8363636363636363,
+    "outside_attack_steps": 0.7162162162162162,
+    "password_cracking_cpu": 0.0,
+    "privilege_escalation": 0.8095238095238095,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.0,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.711864406779661
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.7533632286995515
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.7533632286995515
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.8125,
+    "harrison": 0.6470588235294118,
+    "santos": 0.65,
+    "shaw": 0.6923076923076923,
+    "wardbeck": 0.75,
+    "wheeler": 0.6341463414634146,
+    "wilson": 0.8387096774193549
+   },
+   "p_vs_best": 4.336808689942018e-19
+  },
+  {
+   "model": "qwen3-32b",
+   "name": "Qwen3 32B",
+   "open": true,
+   "size": "33B",
+   "mode": "single",
+   "tp": 86,
+   "fp": 68,
+   "fn": 15,
+   "tn": 135,
+   "no_verdict": 0,
+   "f1": 0.6745098039215687,
+   "precision": 0.5584415584415584,
+   "attacks_missed": 0.1485148514851485,
+   "false_alarms": 0.33497536945812806,
+   "accuracy": 0.7269736842105263,
+   "ci95": {
+    "f1": [
+     0.6240601503759399,
+     0.7251908396946565
+    ],
+    "attacks_missed": [
+     0.07920792079207921,
+     0.21782178217821782
+    ],
+    "false_alarms": [
+     0.270935960591133,
+     0.4039408866995074
+    ]
+   },
+   "usd_per_1000": 0.6156394736842106,
+   "tokens_in": 3810.0394736842104,
+   "tokens_out": 73.55592105263158,
+   "seconds_median": 0.56,
+   "searches": 0.0,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 0,
+   "f1_without_refused": 0.6745098039215687,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 0.7090909090909091,
+    "outside_attack_steps": 0.6486486486486487,
+    "password_cracking_cpu": 0.0,
+    "privilege_escalation": 0.9047619047619048,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.0,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.6745098039215687
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.7166666666666667
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.7107438016528925
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.7428571428571429,
+    "harrison": 0.6666666666666666,
+    "santos": 0.6190476190476191,
+    "shaw": 0.6428571428571429,
+    "wardbeck": 0.7222222222222222,
+    "wheeler": 0.5853658536585366,
+    "wilson": 0.7647058823529411
+   },
+   "p_vs_best": 1.3234889800848443e-23
+  },
+  {
+   "model": "qwen3-32b",
+   "name": "Qwen3 32B",
+   "open": true,
+   "size": "33B",
+   "mode": "agent",
+   "tp": 86,
+   "fp": 70,
+   "fn": 15,
+   "tn": 133,
+   "no_verdict": 0,
+   "f1": 0.669260700389105,
+   "precision": 0.5512820512820513,
+   "attacks_missed": 0.1485148514851485,
+   "false_alarms": 0.3448275862068966,
+   "accuracy": 0.7203947368421053,
+   "ci95": {
+    "f1": [
+     0.6188679245283019,
+     0.72
+    ],
+    "attacks_missed": [
+     0.0891089108910891,
+     0.21782178217821782
+    ],
+    "false_alarms": [
+     0.28078817733990147,
+     0.41379310344827586
+    ]
+   },
+   "usd_per_1000": 1.411899177631579,
+   "tokens_in": 8880.819078947368,
+   "tokens_out": 132.96052631578948,
+   "seconds_median": 1.17,
+   "searches": 0.7894736842105263,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 0,
+   "f1_without_refused": 0.669260700389105,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 0.9166666666666666,
+    "during": 0.6727272727272727,
+    "outside_attack_steps": 0.6486486486486487,
+    "password_cracking_cpu": 0.0,
+    "privilege_escalation": 0.9047619047619048,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.14285714285714285,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.669260700389105
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.7078189300411523
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.6995884773662552
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.6842105263157895,
+    "harrison": 0.7428571428571429,
+    "santos": 0.6666666666666666,
+    "shaw": 0.6451612903225806,
+    "wardbeck": 0.6857142857142857,
+    "wheeler": 0.5581395348837209,
+    "wilson": 0.7222222222222222
+   },
+   "p_vs_best": 6.782881022934827e-23
+  },
+  {
+   "model": "ministral-3-8b",
+   "name": "Ministral 3 8B",
+   "open": true,
+   "size": "8B",
+   "mode": "agent",
+   "tp": 82,
+   "fp": 80,
+   "fn": 19,
+   "tn": 123,
+   "no_verdict": 7,
+   "f1": 0.623574144486692,
+   "precision": 0.5061728395061729,
+   "attacks_missed": 0.18811881188118812,
+   "false_alarms": 0.39408866995073893,
+   "accuracy": 0.6743421052631579,
+   "ci95": {
+    "f1": [
+     0.5680933852140078,
+     0.6719367588932806
+    ],
+    "attacks_missed": [
+     0.1188118811881188,
+     0.26732673267326734
+    ],
+    "false_alarms": [
+     0.33004926108374383,
+     0.4630541871921182
+    ]
+   },
+   "usd_per_1000": 2.499136677631579,
+   "tokens_in": 16100.03947368421,
+   "tokens_out": 560.8717105263158,
+   "seconds_median": 2.825,
+   "searches": 2.4177631578947367,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 30,
+   "f1_without_refused": 0.640625,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 0.6909090909090909,
+    "outside_attack_steps": 0.5743243243243243,
+    "password_cracking_cpu": 0.0,
+    "privilege_escalation": 0.7142857142857143,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.14285714285714285,
+    "web_scan": 1.0,
+    "web_scan_error_log": 0.9285714285714286,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.623574144486692
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.6693877551020408
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.6506024096385542
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.6341463414634146,
+    "harrison": 0.5882352941176471,
+    "santos": 0.5581395348837209,
+    "shaw": 0.6206896551724138,
+    "wardbeck": 0.7368421052631579,
+    "wheeler": 0.5853658536585366,
+    "wilson": 0.6486486486486487
+   },
+   "p_vs_best": 4.8467614016778965e-27
+  },
+  {
+   "model": "nemotron-nano-9b",
+   "name": "Nemotron Nano 9B v2",
+   "open": true,
+   "size": "9B",
+   "mode": "agent",
+   "tp": 89,
+   "fp": 101,
+   "fn": 12,
+   "tn": 102,
+   "no_verdict": 0,
+   "f1": 0.6116838487972509,
+   "precision": 0.46842105263157896,
+   "attacks_missed": 0.1188118811881188,
+   "false_alarms": 0.4975369458128079,
+   "accuracy": 0.6282894736842105,
+   "ci95": {
+    "f1": [
+     0.5693950177935944,
+     0.6530612244897959
+    ],
+    "attacks_missed": [
+     0.0594059405940594,
+     0.18811881188118812
+    ],
+    "false_alarms": [
+     0.42857142857142855,
+     0.5665024630541872
+    ]
+   },
+   "usd_per_1000": 0.6061458223684211,
+   "tokens_in": 6256.5,
+   "tokens_out": 1003.2861842105264,
+   "seconds_median": 5.69,
+   "searches": 0.34539473684210525,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 0,
+   "f1_without_refused": 0.6116838487972509,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 0.9166666666666666,
+    "during": 0.5272727272727272,
+    "outside_attack_steps": 0.49324324324324326,
+    "password_cracking_cpu": 0.0,
+    "privilege_escalation": 1.0,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.2857142857142857,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.6116838487972509
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.6472727272727272
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.6304347826086957
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.6363636363636364,
+    "harrison": 0.6666666666666666,
+    "santos": 0.5098039215686274,
+    "shaw": 0.7142857142857143,
+    "wardbeck": 0.6046511627906976,
+    "wheeler": 0.6190476190476191,
+    "wilson": 0.5853658536585366
+   },
+   "p_vs_best": 3.389636702121535e-31
+  },
+  {
+   "model": "ministral-3-8b",
+   "name": "Ministral 3 8B",
+   "open": true,
+   "size": "8B",
+   "mode": "single",
+   "tp": 84,
+   "fp": 91,
+   "fn": 17,
+   "tn": 112,
+   "no_verdict": 0,
+   "f1": 0.6086956521739131,
+   "precision": 0.48,
+   "attacks_missed": 0.16831683168316833,
+   "false_alarms": 0.4482758620689655,
+   "accuracy": 0.6447368421052632,
+   "ci95": {
+    "f1": [
+     0.5611510791366906,
+     0.6568265682656826
+    ],
+    "attacks_missed": [
+     0.09900990099009901,
+     0.24752475247524752
+    ],
+    "false_alarms": [
+     0.3842364532019704,
+     0.5172413793103449
+    ]
+   },
+   "usd_per_1000": 0.6412144736842106,
+   "tokens_in": 4133.608552631579,
+   "tokens_out": 141.1546052631579,
+   "seconds_median": 0.6,
+   "searches": 0.0,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 20,
+   "f1_without_refused": 0.6086956521739131,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 0.6363636363636364,
+    "outside_attack_steps": 0.5202702702702703,
+    "password_cracking_cpu": 0.3333333333333333,
+    "privilege_escalation": 0.7142857142857143,
+    "service_probe": 1.0,
+    "theft_service_stopped": 0.0,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.6086956521739131
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.6511627906976745
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.6283524904214559
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.6666666666666666,
+    "harrison": 0.5333333333333333,
+    "santos": 0.5909090909090909,
+    "shaw": 0.6428571428571429,
+    "wardbeck": 0.631578947368421,
+    "wheeler": 0.5106382978723404,
+    "wilson": 0.7368421052631579
+   },
+   "p_vs_best": 3.944304526105059e-31
+  },
+  {
+   "model": "nemotron-nano-9b",
+   "name": "Nemotron Nano 9B v2",
+   "open": true,
+   "size": "9B",
+   "mode": "single",
+   "tp": 86,
+   "fp": 96,
+   "fn": 15,
+   "tn": 107,
+   "no_verdict": 0,
+   "f1": 0.607773851590106,
+   "precision": 0.4725274725274725,
+   "attacks_missed": 0.1485148514851485,
+   "false_alarms": 0.4729064039408867,
+   "accuracy": 0.6348684210526315,
+   "ci95": {
+    "f1": [
+     0.5571428571428572,
+     0.6524822695035462
+    ],
+    "attacks_missed": [
+     0.07920792079207921,
+     0.22772277227722773
+    ],
+    "false_alarms": [
+     0.4088669950738916,
+     0.5467980295566502
+    ]
+   },
+   "usd_per_1000": 0.37369904605263154,
+   "tokens_in": 3898.0164473684213,
+   "tokens_out": 607.9046052631579,
+   "seconds_median": 4.17,
+   "searches": 0.0,
+   "cut_off": 0,
+   "refused": 0,
+   "repaired": 2,
+   "f1_without_refused": 0.607773851590106,
+   "right_by_kind": {
+    "dns_scan": 1.0,
+    "dns_theft": 1.0,
+    "during": 0.509090909090909,
+    "outside_attack_steps": 0.5337837837837838,
+    "password_cracking_cpu": 0.16666666666666666,
+    "privilege_escalation": 0.8571428571428571,
+    "service_probe": 0.9166666666666666,
+    "theft_service_stopped": 0.14285714285714285,
+    "web_scan": 1.0,
+    "web_scan_error_log": 1.0,
+    "webshell_command": 1.0
+   },
+   "f1_by_subset": {
+    "all": {
+     "alerts": 304,
+     "f1": 0.607773851590106
+    },
+    "no_headless": {
+     "alerts": 282,
+     "f1": 0.6417910447761194
+    },
+    "no_hidden": {
+     "alerts": 291,
+     "f1": 0.6268656716417911
+    }
+   },
+   "f1_by_network": {
+    "fox": 0.6818181818181818,
+    "harrison": 0.5909090909090909,
+    "santos": 0.5333333333333333,
+    "shaw": 0.6666666666666666,
+    "wardbeck": 0.5789473684210527,
+    "wheeler": 0.5777777777777777,
+    "wilson": 0.6486486486486487
+   },
+   "p_vs_best": 1.8476601514473386e-29
+  }
+ ]
+}

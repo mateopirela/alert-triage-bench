@@ -1,0 +1,181 @@
+{
+ "test_set": {
+  "dev": "7503130857a30a95",
+  "test": "2e538c5a85aa9954"
+ },
+ "models": {
+  "claude-opus-5-5 agent": {
+   "f1": 0.969388,
+   "attacks_missed": 0.059406,
+   "false_alarms": 0.0,
+   "usd_per_1000": 47.568312,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "claude-opus-5-5 single": {
+   "f1": 0.9375,
+   "attacks_missed": 0.108911,
+   "false_alarms": 0.004926,
+   "usd_per_1000": 20.917737,
+   "no_verdict": 4,
+   "cut_off": 0,
+   "refused": 4
+  },
+  "claude-sonnet-5-5 agent": {
+   "f1": 0.924623,
+   "attacks_missed": 0.089109,
+   "false_alarms": 0.029557,
+   "usd_per_1000": 14.910111,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "claude-sonnet-5-5 single": {
+   "f1": 0.920792,
+   "attacks_missed": 0.079208,
+   "false_alarms": 0.039409,
+   "usd_per_1000": 9.462421,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "claude-haiku-5-5 single": {
+   "f1": 0.872038,
+   "attacks_missed": 0.089109,
+   "false_alarms": 0.08867,
+   "usd_per_1000": 0.63467,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "gpt-oss-120b agent": {
+   "f1": 0.861386,
+   "attacks_missed": 0.138614,
+   "false_alarms": 0.068966,
+   "usd_per_1000": 1.839831,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "deepseek-v3.2 agent": {
+   "f1": 0.851852,
+   "attacks_missed": 0.089109,
+   "false_alarms": 0.1133,
+   "usd_per_1000": 37.799176,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "claude-haiku-5-5 agent": {
+   "f1": 0.847926,
+   "attacks_missed": 0.089109,
+   "false_alarms": 0.118227,
+   "usd_per_1000": 1.507102,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "gpt-oss-120b single": {
+   "f1": 0.818605,
+   "attacks_missed": 0.128713,
+   "false_alarms": 0.128079,
+   "usd_per_1000": 0.649087,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "deepseek-v3.2 single": {
+   "f1": 0.814815,
+   "attacks_missed": 0.128713,
+   "false_alarms": 0.133005,
+   "usd_per_1000": 2.078414,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "gpt-oss-20b agent": {
+   "f1": 0.736364,
+   "attacks_missed": 0.19802,
+   "false_alarms": 0.187192,
+   "usd_per_1000": 0.51426,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "gpt-oss-20b single": {
+   "f1": 0.711864,
+   "attacks_missed": 0.168317,
+   "false_alarms": 0.251232,
+   "usd_per_1000": 0.361446,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "qwen3-32b single": {
+   "f1": 0.67451,
+   "attacks_missed": 0.148515,
+   "false_alarms": 0.334975,
+   "usd_per_1000": 0.615639,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "qwen3-32b agent": {
+   "f1": 0.669261,
+   "attacks_missed": 0.148515,
+   "false_alarms": 0.344828,
+   "usd_per_1000": 1.411899,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "ministral-3-8b agent": {
+   "f1": 0.623574,
+   "attacks_missed": 0.188119,
+   "false_alarms": 0.394089,
+   "usd_per_1000": 2.499137,
+   "no_verdict": 7,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "nemotron-nano-9b agent": {
+   "f1": 0.611684,
+   "attacks_missed": 0.118812,
+   "false_alarms": 0.497537,
+   "usd_per_1000": 0.606146,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "ministral-3-8b single": {
+   "f1": 0.608696,
+   "attacks_missed": 0.168317,
+   "false_alarms": 0.448276,
+   "usd_per_1000": 0.641214,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  },
+  "nemotron-nano-9b single": {
+   "f1": 0.607774,
+   "attacks_missed": 0.148515,
+   "false_alarms": 0.472906,
+   "usd_per_1000": 0.373699,
+   "no_verdict": 0,
+   "cut_off": 0,
+   "refused": 0
+  }
+ },
+ "baselines": {
+  "always_benign": 0.0,
+  "severity": 0.159204,
+  "rule_lookup": 0.397661,
+  "best_rule_lookup": 0.0,
+  "keywords": 0.567376
+ },
+ "natural_mix": {
+  "labels_by_content": 0.997967,
+  "labels_by_time_window": 0.992753
+ }
+}

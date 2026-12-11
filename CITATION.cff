@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: >-
+  If you use this benchmark, please cite this repository and the AIT Alert Data Set it is built on.
+title: "alert-triage-bench: can a model tell a real attack from a false alarm, and what does each alert cost?"
+type: software
+authors:
+  - alias: mateopirela
+repository-code: "https://github.com/mateopirela/alert-triage-bench"
+license: MIT
+date-released: "2026-12-10"
+keywords:
+  - security operations
+  - alert triage
+  - intrusion detection
+  - large language models
+  - benchmark
+references:
+  - type: conference-paper
+    title: "Introducing a New Alert Data Set for Multi-Step Attack Analysis"
+    authors:
+      - family-names: Landauer
+        given-names: Max
+      - family-names: Skopik
+        given-names: Florian
+      - family-names: Wurzenberger
+        given-names: Markus
+    doi: 10.1145/3675741.3675748
+    year: 2024
+  - type: dataset
+    title: "AIT Alert Data Set"
+    authors:
+      - family-names: Landauer
+        given-names: Max
+      - family-names: Skopik
+        given-names: Florian
+      - family-names: Wurzenberger
+        given-names: Markus
+    doi: 10.5281/zenodo.8263181
+    year: 2023

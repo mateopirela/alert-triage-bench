@@ -1,0 +1,165 @@
+{
+ "test_set": {
+  "always_benign": {
+   "name": "Always say benign",
+   "tp": 0,
+   "fp": 0,
+   "fn": 101,
+   "tn": 203,
+   "no_verdict": 0,
+   "f1": 0.0,
+   "precision": 0.0,
+   "attacks_missed": 1.0,
+   "false_alarms": 0.0,
+   "accuracy": 0.6677631578947368,
+   "ci95": {
+    "f1": [
+     0.0,
+     0.0
+    ],
+    "attacks_missed": [
+     1.0,
+     1.0
+    ],
+    "false_alarms": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "severity": {
+   "name": "Severity level 1 or higher is an attack",
+   "tp": 16,
+   "fp": 84,
+   "fn": 85,
+   "tn": 119,
+   "no_verdict": 0,
+   "f1": 0.15920398009950248,
+   "precision": 0.16,
+   "attacks_missed": 0.8415841584158416,
+   "false_alarms": 0.41379310344827586,
+   "accuracy": 0.4440789473684211,
+   "ci95": {
+    "f1": [
+     0.09230769230769231,
+     0.22748815165876776
+    ],
+    "attacks_missed": [
+     0.7722772277227723,
+     0.9108910891089109
+    ],
+    "false_alarms": [
+     0.3448275862068966,
+     0.4827586206896552
+    ]
+   }
+  },
+  "rule_lookup": {
+   "name": "Rule lookup learned on the russellmitchell network",
+   "tp": 34,
+   "fp": 36,
+   "fn": 67,
+   "tn": 167,
+   "no_verdict": 0,
+   "f1": 0.39766081871345027,
+   "precision": 0.4857142857142857,
+   "attacks_missed": 0.6633663366336634,
+   "false_alarms": 0.17733990147783252,
+   "accuracy": 0.6611842105263158,
+   "ci95": {
+    "f1": [
+     0.2967741935483871,
+     0.4888888888888889
+    ],
+    "attacks_missed": [
+     0.5643564356435643,
+     0.7623762376237624
+    ],
+    "false_alarms": [
+     0.12315270935960591,
+     0.2315270935960591
+    ]
+   }
+  },
+  "best_rule_lookup": {
+   "name": "Best rule lookup possible, fitted on the test answers",
+   "tp": 0,
+   "fp": 0,
+   "fn": 101,
+   "tn": 203,
+   "no_verdict": 0,
+   "f1": 0.0,
+   "precision": 0.0,
+   "attacks_missed": 1.0,
+   "false_alarms": 0.0,
+   "accuracy": 0.6677631578947368,
+   "ci95": {
+    "f1": [
+     0.0,
+     0.0
+    ],
+    "attacks_missed": [
+     1.0,
+     1.0
+    ],
+    "false_alarms": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "keywords": {
+   "name": "Seven keywords seen in the development network",
+   "tp": 40,
+   "fp": 0,
+   "fn": 61,
+   "tn": 203,
+   "no_verdict": 0,
+   "f1": 0.5673758865248227,
+   "precision": 1.0,
+   "attacks_missed": 0.6039603960396039,
+   "false_alarms": 0.0,
+   "accuracy": 0.7993421052631579,
+   "ci95": {
+    "f1": [
+     0.4580152671755725,
+     0.6622516556291391
+    ],
+    "attacks_missed": [
+     0.504950495049505,
+     0.7029702970297029
+    ],
+    "false_alarms": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "natural_mix": {
+  "labels_by_content": {
+   "tn": 864499,
+   "fn": 6170,
+   "tp": 1727892,
+   "fp": 871,
+   "f1": 0.9979666890472374,
+   "precision": 0.9994961715399971,
+   "attacks_missed": 0.0035581196058733773,
+   "false_alarms": 0.0010065058876549916,
+   "accuracy": 0.9972913313369998,
+   "alerts": 2599432
+  },
+  "labels_by_time_window": {
+   "tn": 856930,
+   "fn": 24449,
+   "tp": 1728117,
+   "fp": 781,
+   "f1": 0.9927530487174361,
+   "precision": 0.9995482671620882,
+   "attacks_missed": 0.013950401867889711,
+   "false_alarms": 0.0009105631150818866,
+   "accuracy": 0.990334359150389,
+   "alerts": 2610277
+  }
+ }
+}

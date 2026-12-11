@@ -1,0 +1,1076 @@
+network,rule,name,label,reason,time,alerts
+fox,aminer:10,AMiner: High entropy in Apache Access user agent.,benign,outside_attack_steps,outside,2
+fox,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,attack,web_scan,inside,2
+fox,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,benign,outside_attack_steps,outside,39
+fox,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,unclear,,inside,2
+fox,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,attack,web_scan,inside,1
+fox,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,benign,outside_attack_steps,outside,1
+fox,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,unclear,,outside,1
+fox,aminer:13,AMiner: New syscall parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+fox,aminer:14,AMiner: New service_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,20
+fox,aminer:14,AMiner: New service_start parameter combination in Audit logs.,unclear,,inside,1
+fox,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,attack,theft_service_stopped,inside,1
+fox,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,benign,outside_attack_steps,outside,20
+fox,aminer:16,AMiner: New login parameter combination in Audit logs.,benign,outside_attack_steps,outside,6
+fox,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+fox,aminer:18,AMiner: New user_start parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+fox,aminer:18,AMiner: New user_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,8
+fox,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+fox,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,benign,outside_attack_steps,outside,20
+fox,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+fox,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,benign,outside_attack_steps,outside,14
+fox,aminer:21,AMiner: New user_login parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+fox,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,benign,outside_attack_steps,outside,6
+fox,aminer:23,AMiner: New user_end parameter combination in Audit logs.,benign,outside_attack_steps,outside,6
+fox,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,benign,outside_attack_steps,outside,3
+fox,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+fox,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,benign,outside_attack_steps,outside,7
+fox,aminer:26,AMiner: New apparmor parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+fox,aminer:27,AMiner: New ip address in DNS logs.,attack,dns_theft,outside,4
+fox,aminer:27,AMiner: New ip address in DNS logs.,benign,outside_attack_steps,outside,33
+fox,aminer:28,AMiner: New query record in DNS logs.,attack,dns_theft,outside,1
+fox,aminer:28,AMiner: New query record in DNS logs.,benign,outside_attack_steps,outside,5
+fox,aminer:29,AMiner: New characters in DNS domain.,attack,dns_theft,outside,1
+fox,aminer:3,AMiner: New event type.,attack,dns_theft,outside,3
+fox,aminer:3,AMiner: New event type.,attack,privilege_escalation,inside,3
+fox,aminer:3,AMiner: New event type.,attack,service_probe,inside,79
+fox,aminer:3,AMiner: New event type.,attack,web_scan_error_log,inside,1342
+fox,aminer:3,AMiner: New event type.,benign,outside_attack_steps,outside,124
+fox,aminer:3,AMiner: New event type.,unclear,,inside,15
+fox,aminer:30,AMiner: High entropy in DNS domain.,attack,dns_theft,outside,1
+fox,aminer:30,AMiner: High entropy in DNS domain.,benign,outside_attack_steps,outside,435
+fox,aminer:30,AMiner: High entropy in DNS domain.,unclear,,inside,6
+fox,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,attack,dns_theft,outside,11
+fox,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,unclear,,inside,1
+fox,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,unclear,,outside,31
+fox,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,attack,dns_theft,outside,5
+fox,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,unclear,,outside,98
+fox,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,attack,dns_theft,outside,5
+fox,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,unclear,,inside,1
+fox,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,unclear,,outside,52
+fox,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,attack,dns_theft,outside,3
+fox,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,unclear,,outside,22
+fox,aminer:35,AMiner: CPU value out of expected range in monitoring logs.,benign,outside_attack_steps,outside,28
+fox,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,attack,password_cracking_cpu,inside,1
+fox,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,benign,outside_attack_steps,outside,16
+fox,aminer:4,AMiner: New status code in Apache Access log.,attack,web_scan,inside,739
+fox,aminer:4,AMiner: New status code in Apache Access log.,benign,outside_attack_steps,outside,15
+fox,aminer:4,AMiner: New status code in Apache Access log.,unclear,,inside,12
+fox,aminer:5,AMiner: New request method in Apache Access log.,attack,web_scan,inside,4736
+fox,aminer:5,AMiner: New request method in Apache Access log.,benign,outside_attack_steps,outside,8
+fox,aminer:6,AMiner: High entropy in Apache Access request.,attack,webshell_command,inside,4
+fox,aminer:6,AMiner: High entropy in Apache Access request.,benign,outside_attack_steps,outside,7
+fox,aminer:7,AMiner: New characters in Apache Access request.,attack,web_scan,inside,2463
+fox,aminer:7,AMiner: New characters in Apache Access request.,benign,outside_attack_steps,outside,80
+fox,aminer:8,AMiner: High entropy in Apache Access referer.,benign,outside_attack_steps,outside,2
+fox,aminer:9,AMiner: New characters in Apache Access referer.,benign,outside_attack_steps,outside,18
+fox,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,outside_attack_steps,outside,770
+fox,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,attack,web_scan,inside,24
+fox,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,unclear,,inside,24
+fox,suricata:2025105,ET INFO DNS Query for Suspicious .ga Domain,benign,outside_attack_steps,outside,4
+fox,suricata:2025105,ET INFO DNS Query for Suspicious .ga Domain,unclear,,outside,2
+fox,suricata:2025109,ET INFO Suspicious Domain (*.ga) in TLS SNI,benign,outside_attack_steps,outside,4
+fox,suricata:2025109,ET INFO Suspicious Domain (*.ga) in TLS SNI,unclear,,outside,2
+fox,suricata:2027757,ET DNS Query for .to TLD,benign,outside_attack_steps,outside,14
+fox,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,benign,outside_attack_steps,outside,12
+fox,suricata:2027865,ET INFO Observed DNS Query to .cloud TLD,benign,outside_attack_steps,outside,62
+fox,suricata:2027865,ET INFO Observed DNS Query to .cloud TLD,unclear,,inside,2
+fox,suricata:2220000,SURICATA SMTP invalid reply,unclear,,inside,4
+fox,suricata:2220006,SURICATA SMTP no server welcome message,unclear,,inside,4
+fox,suricata:2221001,SURICATA HTTP gzip decompression failed,unclear,,outside,4
+fox,suricata:2221004,SURICATA HTTP invalid response chunk len,unclear,,outside,2
+fox,suricata:2221010,SURICATA HTTP unable to match response to request,benign,outside_attack_steps,outside,62
+fox,suricata:2221010,SURICATA HTTP unable to match response to request,unclear,,inside,4
+fox,suricata:2230000,SURICATA TLS invalid SSLv2 header,unclear,,inside,4
+fox,suricata:2230003,SURICATA TLS invalid handshake message,benign,during_attack_usual_traffic,outside,32
+fox,suricata:2230003,SURICATA TLS invalid handshake message,benign,outside_attack_steps,outside,9864
+fox,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,inside,308
+fox,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,outside,376
+fox,suricata:2230010,SURICATA TLS invalid record/traffic,benign,during_attack_usual_traffic,outside,32
+fox,suricata:2230010,SURICATA TLS invalid record/traffic,benign,outside_attack_steps,outside,9864
+fox,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,inside,312
+fox,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,outside,376
+fox,wazuh:2501,syslog: User authentication failure.,benign,during_attack_user_mistypes_password,inside,2
+fox,wazuh:2501,syslog: User authentication failure.,benign,during_attack_user_mistypes_password,outside,4
+fox,wazuh:2501,syslog: User authentication failure.,benign,outside_attack_steps,outside,36
+fox,wazuh:30305,Apache: Attempt to access forbidden file or directory.,attack,web_scan_error_log,inside,563
+fox,wazuh:30305,Apache: Attempt to access forbidden file or directory.,unclear,,inside,12
+fox,wazuh:30306,Apache: Attempt to access forbidden directory index.,attack,web_scan_error_log,inside,83
+fox,wazuh:31101,Web server 400 error code.,attack,web_scan,inside,380042
+fox,wazuh:31101,Web server 400 error code.,benign,outside_attack_steps,outside,8
+fox,wazuh:31101,Web server 400 error code.,unclear,,inside,12
+fox,wazuh:31104,Common web attack.,attack,web_scan,inside,182
+fox,wazuh:31122,Web server 500 error code (Internal Error).,attack,web_scan,inside,14
+fox,wazuh:31122,Web server 500 error code (Internal Error).,benign,outside_attack_steps,outside,16
+fox,wazuh:31151,Multiple web server 400 error codes from same source ip.,attack,web_scan,inside,29285
+fox,wazuh:31509,CMS (WordPress or Joomla) login attempt.,benign,outside_attack_steps,outside,26
+fox,wazuh:31509,CMS (WordPress or Joomla) login attempt.,unclear,,inside,1
+fox,wazuh:31509,CMS (WordPress or Joomla) login attempt.,unclear,,outside,3
+fox,wazuh:31516,Suspicious URL access.,attack,web_scan,inside,462
+fox,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,inside,20
+fox,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,outside,20
+fox,wazuh:52507,ClamAV database update,benign,outside_attack_steps,outside,1140
+fox,wazuh:5304,User successfully changed UID.,attack,privilege_escalation,inside,1
+fox,wazuh:5402,Successful sudo to ROOT executed.,attack,privilege_escalation,inside,3
+fox,wazuh:5402,Successful sudo to ROOT executed.,benign,outside_attack_steps,outside,1
+fox,wazuh:5403,First time user executed sudo.,benign,outside_attack_steps,outside,2
+fox,wazuh:5501,PAM: Login session opened.,attack,privilege_escalation,inside,3
+fox,wazuh:5501,PAM: Login session opened.,benign,outside_attack_steps,outside,19
+fox,wazuh:5501,PAM: Login session opened.,unclear,,inside,1
+fox,wazuh:5502,PAM: Login session closed.,attack,privilege_escalation,inside,2
+fox,wazuh:5502,PAM: Login session closed.,benign,outside_attack_steps,outside,15
+fox,wazuh:5503,PAM: User login failed.,benign,during_attack_user_mistypes_password,inside,1
+fox,wazuh:5503,PAM: User login failed.,benign,during_attack_user_mistypes_password,outside,2
+fox,wazuh:5503,PAM: User login failed.,benign,outside_attack_steps,outside,175
+fox,wazuh:5551,PAM: Multiple failed logins in a small period of time.,benign,outside_attack_steps,outside,17
+fox,wazuh:5706,sshd: insecure connection attempt (scan).,attack,service_probe,inside,6
+fox,wazuh:5706,sshd: insecure connection attempt (scan).,unclear,,inside,1
+fox,wazuh:5715,sshd: authentication success.,benign,outside_attack_steps,outside,8
+fox,wazuh:80730,Auditd: SELinux permission check.,benign,outside_attack_steps,outside,24
+fox,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,inside,855
+fox,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,outside,930
+fox,wazuh:9701,Dovecot Authentication Success.,benign,outside_attack_steps,outside,26157
+fox,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,during_attack_user_mistypes_password,inside,3
+fox,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,during_attack_user_mistypes_password,outside,6
+fox,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,outside_attack_steps,outside,183
+fox,wazuh:9751,Dovecot brute force attack (multiple auth failures).,benign,outside_attack_steps,outside,9
+harrison,aminer:10,AMiner: High entropy in Apache Access user agent.,benign,outside_attack_steps,outside,2
+harrison,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,attack,web_scan,inside,2
+harrison,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,benign,outside_attack_steps,outside,18
+harrison,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,unclear,,inside,1
+harrison,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,benign,outside_attack_steps,outside,1
+harrison,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,unclear,,inside,1
+harrison,aminer:13,AMiner: New syscall parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+harrison,aminer:14,AMiner: New service_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,24
+harrison,aminer:14,AMiner: New service_start parameter combination in Audit logs.,unclear,,inside,2
+harrison,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,attack,theft_service_stopped,inside,1
+harrison,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,benign,outside_attack_steps,outside,24
+harrison,aminer:16,AMiner: New login parameter combination in Audit logs.,benign,outside_attack_steps,outside,3
+harrison,aminer:16,AMiner: New login parameter combination in Audit logs.,unclear,,inside,1
+harrison,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,attack,privilege_escalation,inside,3
+harrison,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+harrison,aminer:18,AMiner: New user_start parameter combination in Audit logs.,attack,privilege_escalation,inside,4
+harrison,aminer:18,AMiner: New user_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,3
+harrison,aminer:18,AMiner: New user_start parameter combination in Audit logs.,unclear,,inside,1
+harrison,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+harrison,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,benign,outside_attack_steps,outside,11
+harrison,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,unclear,,inside,1
+harrison,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+harrison,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,benign,outside_attack_steps,outside,9
+harrison,aminer:21,AMiner: New user_login parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+harrison,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,attack,privilege_escalation,inside,3
+harrison,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,benign,outside_attack_steps,outside,3
+harrison,aminer:23,AMiner: New user_end parameter combination in Audit logs.,attack,privilege_escalation,inside,3
+harrison,aminer:23,AMiner: New user_end parameter combination in Audit logs.,benign,outside_attack_steps,outside,3
+harrison,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,attack,privilege_escalation,inside,3
+harrison,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+harrison,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+harrison,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,benign,outside_attack_steps,outside,3
+harrison,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,unclear,,inside,1
+harrison,aminer:26,AMiner: New apparmor parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+harrison,aminer:27,AMiner: New ip address in DNS logs.,attack,dns_theft,outside,4
+harrison,aminer:27,AMiner: New ip address in DNS logs.,benign,outside_attack_steps,outside,30
+harrison,aminer:28,AMiner: New query record in DNS logs.,attack,dns_theft,outside,1
+harrison,aminer:28,AMiner: New query record in DNS logs.,benign,outside_attack_steps,outside,5
+harrison,aminer:29,AMiner: New characters in DNS domain.,attack,dns_theft,outside,2
+harrison,aminer:3,AMiner: New event type.,attack,dns_theft,outside,3
+harrison,aminer:3,AMiner: New event type.,attack,privilege_escalation,inside,19
+harrison,aminer:3,AMiner: New event type.,attack,service_probe,inside,36
+harrison,aminer:3,AMiner: New event type.,attack,web_scan_error_log,inside,1341
+harrison,aminer:3,AMiner: New event type.,benign,outside_attack_steps,outside,103
+harrison,aminer:3,AMiner: New event type.,unclear,,inside,14
+harrison,aminer:30,AMiner: High entropy in DNS domain.,attack,dns_theft,outside,1
+harrison,aminer:30,AMiner: High entropy in DNS domain.,benign,outside_attack_steps,outside,147
+harrison,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,attack,dns_theft,outside,4
+harrison,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,unclear,,outside,33
+harrison,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,attack,dns_theft,outside,4
+harrison,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,unclear,,outside,28
+harrison,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,attack,dns_theft,outside,3
+harrison,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,unclear,,outside,15
+harrison,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,attack,dns_theft,outside,3
+harrison,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,unclear,,outside,4
+harrison,aminer:35,AMiner: CPU value out of expected range in monitoring logs.,attack,password_cracking_cpu,inside,1
+harrison,aminer:35,AMiner: CPU value out of expected range in monitoring logs.,benign,outside_attack_steps,outside,31
+harrison,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,benign,outside_attack_steps,outside,69
+harrison,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,unclear,,inside,2
+harrison,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,unclear,,outside,2
+harrison,aminer:4,AMiner: New status code in Apache Access log.,attack,web_scan,inside,753
+harrison,aminer:4,AMiner: New status code in Apache Access log.,benign,outside_attack_steps,outside,11
+harrison,aminer:4,AMiner: New status code in Apache Access log.,unclear,,inside,6
+harrison,aminer:4,AMiner: New status code in Apache Access log.,unclear,,outside,2
+harrison,aminer:5,AMiner: New request method in Apache Access log.,attack,web_scan,inside,4814
+harrison,aminer:5,AMiner: New request method in Apache Access log.,benign,outside_attack_steps,outside,17
+harrison,aminer:6,AMiner: High entropy in Apache Access request.,attack,webshell_command,inside,4
+harrison,aminer:6,AMiner: High entropy in Apache Access request.,benign,outside_attack_steps,outside,2
+harrison,aminer:7,AMiner: New characters in Apache Access request.,attack,web_scan,inside,2490
+harrison,aminer:7,AMiner: New characters in Apache Access request.,benign,outside_attack_steps,outside,33
+harrison,aminer:7,AMiner: New characters in Apache Access request.,unclear,,inside,2
+harrison,aminer:8,AMiner: High entropy in Apache Access referer.,benign,outside_attack_steps,outside,2
+harrison,aminer:9,AMiner: New characters in Apache Access referer.,benign,outside_attack_steps,outside,13
+harrison,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,during_attack_usual_traffic,outside,14
+harrison,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,outside_attack_steps,outside,1110
+harrison,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,unclear,,outside,14
+harrison,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,attack,web_scan,inside,12
+harrison,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,unclear,,inside,12
+harrison,suricata:2025105,ET INFO DNS Query for Suspicious .ga Domain,benign,outside_attack_steps,outside,2
+harrison,suricata:2025109,ET INFO Suspicious Domain (*.ga) in TLS SNI,benign,outside_attack_steps,outside,2
+harrison,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,benign,during_attack_usual_traffic,inside,1412
+harrison,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,benign,during_attack_usual_traffic,outside,984
+harrison,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,benign,outside_attack_steps,outside,91970
+harrison,suricata:2027865,ET INFO Observed DNS Query to .cloud TLD,benign,during_attack_usual_traffic,inside,10
+harrison,suricata:2027865,ET INFO Observed DNS Query to .cloud TLD,benign,outside_attack_steps,outside,187
+harrison,suricata:2027865,ET INFO Observed DNS Query to .cloud TLD,unclear,,inside,6
+harrison,suricata:2220000,SURICATA SMTP invalid reply,unclear,,inside,4
+harrison,suricata:2220006,SURICATA SMTP no server welcome message,unclear,,inside,4
+harrison,suricata:2221001,SURICATA HTTP gzip decompression failed,benign,outside_attack_steps,outside,6
+harrison,suricata:2221004,SURICATA HTTP invalid response chunk len,benign,outside_attack_steps,outside,2
+harrison,suricata:2221010,SURICATA HTTP unable to match response to request,benign,outside_attack_steps,outside,30
+harrison,suricata:2221010,SURICATA HTTP unable to match response to request,unclear,,outside,50
+harrison,suricata:2230000,SURICATA TLS invalid SSLv2 header,unclear,,inside,4
+harrison,suricata:2230002,SURICATA TLS invalid record type,unclear,,inside,2
+harrison,suricata:2230003,SURICATA TLS invalid handshake message,benign,during_attack_usual_traffic,inside,476
+harrison,suricata:2230003,SURICATA TLS invalid handshake message,benign,during_attack_usual_traffic,outside,236
+harrison,suricata:2230003,SURICATA TLS invalid handshake message,benign,outside_attack_steps,outside,17447
+harrison,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,inside,1040
+harrison,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,outside,276
+harrison,suricata:2230010,SURICATA TLS invalid record/traffic,benign,during_attack_usual_traffic,inside,476
+harrison,suricata:2230010,SURICATA TLS invalid record/traffic,benign,during_attack_usual_traffic,outside,236
+harrison,suricata:2230010,SURICATA TLS invalid record/traffic,benign,outside_attack_steps,outside,17447
+harrison,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,inside,1046
+harrison,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,outside,276
+harrison,suricata:2240001,SURICATA DNS Unsolicited response,unclear,,outside,2
+harrison,wazuh:2501,syslog: User authentication failure.,benign,during_attack_user_mistypes_password,inside,2
+harrison,wazuh:2501,syslog: User authentication failure.,benign,during_attack_user_mistypes_password,outside,4
+harrison,wazuh:2501,syslog: User authentication failure.,benign,outside_attack_steps,outside,52
+harrison,wazuh:30305,Apache: Attempt to access forbidden file or directory.,attack,web_scan_error_log,inside,557
+harrison,wazuh:30305,Apache: Attempt to access forbidden file or directory.,unclear,,inside,12
+harrison,wazuh:30306,Apache: Attempt to access forbidden directory index.,attack,web_scan_error_log,inside,84
+harrison,wazuh:31101,Web server 400 error code.,attack,web_scan,inside,384479
+harrison,wazuh:31101,Web server 400 error code.,benign,outside_attack_steps,outside,4
+harrison,wazuh:31101,Web server 400 error code.,unclear,,inside,6
+harrison,wazuh:31104,Common web attack.,attack,web_scan,inside,184
+harrison,wazuh:31122,Web server 500 error code (Internal Error).,attack,web_scan,inside,12
+harrison,wazuh:31151,Multiple web server 400 error codes from same source ip.,attack,web_scan,inside,29619
+harrison,wazuh:31509,CMS (WordPress or Joomla) login attempt.,benign,outside_attack_steps,outside,82
+harrison,wazuh:31509,CMS (WordPress or Joomla) login attempt.,unclear,,inside,8
+harrison,wazuh:31516,Suspicious URL access.,attack,web_scan,inside,467
+harrison,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,inside,26
+harrison,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,outside,20
+harrison,wazuh:52507,ClamAV database update,benign,outside_attack_steps,outside,922
+harrison,wazuh:5304,User successfully changed UID.,attack,privilege_escalation,inside,1
+harrison,wazuh:5402,Successful sudo to ROOT executed.,attack,privilege_escalation,inside,3
+harrison,wazuh:5403,First time user executed sudo.,attack,privilege_escalation,inside,1
+harrison,wazuh:5501,PAM: Login session opened.,attack,privilege_escalation,inside,4
+harrison,wazuh:5501,PAM: Login session opened.,unclear,,inside,1
+harrison,wazuh:5502,PAM: Login session closed.,attack,privilege_escalation,inside,3
+harrison,wazuh:5503,PAM: User login failed.,benign,during_attack_user_mistypes_password,inside,1
+harrison,wazuh:5503,PAM: User login failed.,benign,during_attack_user_mistypes_password,outside,2
+harrison,wazuh:5503,PAM: User login failed.,benign,outside_attack_steps,outside,49
+harrison,wazuh:5551,PAM: Multiple failed logins in a small period of time.,benign,outside_attack_steps,outside,2
+harrison,wazuh:5706,sshd: insecure connection attempt (scan).,attack,service_probe,inside,2
+harrison,wazuh:80730,Auditd: SELinux permission check.,benign,outside_attack_steps,outside,4
+harrison,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,inside,2001
+harrison,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,outside,945
+harrison,wazuh:9701,Dovecot Authentication Success.,benign,outside_attack_steps,outside,29292
+harrison,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,during_attack_user_mistypes_password,inside,3
+harrison,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,during_attack_user_mistypes_password,outside,6
+harrison,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,outside_attack_steps,outside,98
+harrison,wazuh:9751,Dovecot brute force attack (multiple auth failures).,benign,outside_attack_steps,outside,1
+russellmitchell,aminer:10,AMiner: High entropy in Apache Access user agent.,benign,outside_attack_steps,outside,2
+russellmitchell,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,attack,webshell_command,inside,1
+russellmitchell,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,benign,outside_attack_steps,outside,15
+russellmitchell,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,unclear,,inside,1
+russellmitchell,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,attack,webshell_command,inside,1
+russellmitchell,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,benign,outside_attack_steps,outside,1
+russellmitchell,aminer:13,AMiner: New syscall parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+russellmitchell,aminer:14,AMiner: New service_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,24
+russellmitchell,aminer:14,AMiner: New service_start parameter combination in Audit logs.,unclear,,inside,1
+russellmitchell,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,attack,theft_service_stopped,inside,1
+russellmitchell,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,benign,outside_attack_steps,outside,24
+russellmitchell,aminer:16,AMiner: New login parameter combination in Audit logs.,benign,outside_attack_steps,outside,5
+russellmitchell,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+russellmitchell,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+russellmitchell,aminer:18,AMiner: New user_start parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+russellmitchell,aminer:18,AMiner: New user_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,5
+russellmitchell,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+russellmitchell,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,benign,outside_attack_steps,outside,10
+russellmitchell,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+russellmitchell,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,benign,outside_attack_steps,outside,6
+russellmitchell,aminer:21,AMiner: New user_login parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+russellmitchell,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+russellmitchell,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,benign,outside_attack_steps,outside,4
+russellmitchell,aminer:23,AMiner: New user_end parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+russellmitchell,aminer:23,AMiner: New user_end parameter combination in Audit logs.,benign,outside_attack_steps,outside,4
+russellmitchell,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+russellmitchell,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+russellmitchell,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+russellmitchell,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,benign,outside_attack_steps,outside,5
+russellmitchell,aminer:26,AMiner: New apparmor parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+russellmitchell,aminer:27,AMiner: New ip address in DNS logs.,attack,dns_theft,outside,4
+russellmitchell,aminer:27,AMiner: New ip address in DNS logs.,benign,outside_attack_steps,outside,24
+russellmitchell,aminer:28,AMiner: New query record in DNS logs.,attack,dns_theft,outside,1
+russellmitchell,aminer:28,AMiner: New query record in DNS logs.,benign,outside_attack_steps,outside,5
+russellmitchell,aminer:29,AMiner: New characters in DNS domain.,attack,dns_theft,outside,2
+russellmitchell,aminer:3,AMiner: New event type.,attack,dns_theft,outside,3
+russellmitchell,aminer:3,AMiner: New event type.,attack,privilege_escalation,inside,9
+russellmitchell,aminer:3,AMiner: New event type.,attack,service_probe,inside,134
+russellmitchell,aminer:3,AMiner: New event type.,attack,web_scan_error_log,inside,48
+russellmitchell,aminer:3,AMiner: New event type.,benign,outside_attack_steps,outside,255
+russellmitchell,aminer:3,AMiner: New event type.,unclear,,inside,28
+russellmitchell,aminer:30,AMiner: High entropy in DNS domain.,attack,dns_theft,outside,1
+russellmitchell,aminer:30,AMiner: High entropy in DNS domain.,benign,outside_attack_steps,outside,32
+russellmitchell,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,attack,dns_theft,outside,8
+russellmitchell,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,unclear,,inside,1
+russellmitchell,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,unclear,,outside,21
+russellmitchell,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,attack,dns_theft,outside,4
+russellmitchell,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,attack,dns_theft,outside,4
+russellmitchell,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,unclear,,outside,11
+russellmitchell,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,attack,dns_theft,outside,2
+russellmitchell,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,unclear,,outside,3
+russellmitchell,aminer:35,AMiner: CPU value out of expected range in monitoring logs.,attack,password_cracking_cpu,inside,1
+russellmitchell,aminer:35,AMiner: CPU value out of expected range in monitoring logs.,benign,outside_attack_steps,outside,17
+russellmitchell,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,attack,password_cracking_cpu,inside,1
+russellmitchell,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,benign,outside_attack_steps,outside,7
+russellmitchell,aminer:4,AMiner: New status code in Apache Access log.,attack,web_scan,inside,28
+russellmitchell,aminer:4,AMiner: New status code in Apache Access log.,benign,outside_attack_steps,outside,10
+russellmitchell,aminer:4,AMiner: New status code in Apache Access log.,unclear,,inside,12
+russellmitchell,aminer:5,AMiner: New request method in Apache Access log.,attack,web_scan,inside,3169
+russellmitchell,aminer:5,AMiner: New request method in Apache Access log.,benign,outside_attack_steps,outside,8
+russellmitchell,aminer:6,AMiner: High entropy in Apache Access request.,attack,webshell_command,inside,4
+russellmitchell,aminer:6,AMiner: High entropy in Apache Access request.,benign,outside_attack_steps,outside,3
+russellmitchell,aminer:7,AMiner: New characters in Apache Access request.,attack,web_scan,inside,29
+russellmitchell,aminer:7,AMiner: New characters in Apache Access request.,benign,outside_attack_steps,outside,23
+russellmitchell,aminer:8,AMiner: High entropy in Apache Access referer.,benign,outside_attack_steps,outside,2
+russellmitchell,aminer:9,AMiner: New characters in Apache Access referer.,benign,outside_attack_steps,outside,16
+russellmitchell,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,during_attack_usual_traffic,outside,8
+russellmitchell,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,outside_attack_steps,outside,600
+russellmitchell,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,unclear,,outside,12
+russellmitchell,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,attack,web_scan,inside,27
+russellmitchell,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,unclear,,inside,27
+russellmitchell,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,benign,outside_attack_steps,outside,18
+russellmitchell,suricata:2027865,ET INFO Observed DNS Query to .cloud TLD,benign,outside_attack_steps,outside,18
+russellmitchell,suricata:2220000,SURICATA SMTP invalid reply,unclear,,inside,8
+russellmitchell,suricata:2220006,SURICATA SMTP no server welcome message,unclear,,inside,8
+russellmitchell,suricata:2221001,SURICATA HTTP gzip decompression failed,benign,outside_attack_steps,outside,4
+russellmitchell,suricata:2221004,SURICATA HTTP invalid response chunk len,unclear,,inside,2
+russellmitchell,suricata:2221010,SURICATA HTTP unable to match response to request,benign,outside_attack_steps,outside,30
+russellmitchell,suricata:2221010,SURICATA HTTP unable to match response to request,unclear,,inside,2
+russellmitchell,suricata:2230000,SURICATA TLS invalid SSLv2 header,unclear,,inside,8
+russellmitchell,suricata:2230002,SURICATA TLS invalid record type,unclear,,inside,4
+russellmitchell,suricata:2230003,SURICATA TLS invalid handshake message,benign,during_attack_usual_traffic,inside,100
+russellmitchell,suricata:2230003,SURICATA TLS invalid handshake message,benign,during_attack_usual_traffic,outside,36
+russellmitchell,suricata:2230003,SURICATA TLS invalid handshake message,benign,outside_attack_steps,outside,8560
+russellmitchell,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,inside,64
+russellmitchell,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,outside,32
+russellmitchell,suricata:2230010,SURICATA TLS invalid record/traffic,benign,during_attack_usual_traffic,inside,100
+russellmitchell,suricata:2230010,SURICATA TLS invalid record/traffic,benign,during_attack_usual_traffic,outside,36
+russellmitchell,suricata:2230010,SURICATA TLS invalid record/traffic,benign,outside_attack_steps,outside,8560
+russellmitchell,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,inside,76
+russellmitchell,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,outside,32
+russellmitchell,wazuh:2501,syslog: User authentication failure.,benign,outside_attack_steps,outside,30
+russellmitchell,wazuh:30305,Apache: Attempt to access forbidden file or directory.,attack,web_scan_error_log,inside,19
+russellmitchell,wazuh:30305,Apache: Attempt to access forbidden file or directory.,unclear,,inside,12
+russellmitchell,wazuh:30306,Apache: Attempt to access forbidden directory index.,attack,web_scan_error_log,inside,1
+russellmitchell,wazuh:31101,Web server 400 error code.,attack,web_scan,inside,7093
+russellmitchell,wazuh:31101,Web server 400 error code.,unclear,,inside,12
+russellmitchell,wazuh:31104,Common web attack.,attack,web_scan,inside,2
+russellmitchell,wazuh:31122,Web server 500 error code (Internal Error).,attack,web_scan,inside,1
+russellmitchell,wazuh:31151,Multiple web server 400 error codes from same source ip.,attack,web_scan,inside,550
+russellmitchell,wazuh:31516,Suspicious URL access.,attack,web_scan,inside,6
+russellmitchell,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,inside,24
+russellmitchell,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,outside,14
+russellmitchell,wazuh:52507,ClamAV database update,benign,outside_attack_steps,outside,738
+russellmitchell,wazuh:5304,User successfully changed UID.,attack,privilege_escalation,inside,1
+russellmitchell,wazuh:5402,Successful sudo to ROOT executed.,attack,privilege_escalation,inside,2
+russellmitchell,wazuh:5501,PAM: Login session opened.,attack,privilege_escalation,inside,2
+russellmitchell,wazuh:5501,PAM: Login session opened.,benign,outside_attack_steps,outside,12
+russellmitchell,wazuh:5502,PAM: Login session closed.,attack,privilege_escalation,inside,1
+russellmitchell,wazuh:5502,PAM: Login session closed.,benign,outside_attack_steps,outside,9
+russellmitchell,wazuh:5503,PAM: User login failed.,benign,outside_attack_steps,outside,15
+russellmitchell,wazuh:5706,sshd: insecure connection attempt (scan).,attack,service_probe,inside,9
+russellmitchell,wazuh:5706,sshd: insecure connection attempt (scan).,unclear,,inside,1
+russellmitchell,wazuh:5715,sshd: authentication success.,benign,outside_attack_steps,outside,6
+russellmitchell,wazuh:80730,Auditd: SELinux permission check.,benign,outside_attack_steps,outside,24
+russellmitchell,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,inside,375
+russellmitchell,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,outside,429
+russellmitchell,wazuh:9701,Dovecot Authentication Success.,benign,outside_attack_steps,outside,13632
+russellmitchell,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,outside_attack_steps,outside,91
+russellmitchell,wazuh:9751,Dovecot brute force attack (multiple auth failures).,benign,outside_attack_steps,outside,5
+santos,aminer:10,AMiner: High entropy in Apache Access user agent.,benign,outside_attack_steps,outside,2
+santos,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,attack,webshell_command,inside,1
+santos,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,benign,outside_attack_steps,outside,14
+santos,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,benign,outside_attack_steps,outside,2
+santos,aminer:13,AMiner: New syscall parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+santos,aminer:14,AMiner: New service_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,23
+santos,aminer:14,AMiner: New service_start parameter combination in Audit logs.,unclear,,inside,2
+santos,aminer:14,AMiner: New service_start parameter combination in Audit logs.,unclear,,outside,2
+santos,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,attack,theft_service_stopped,inside,1
+santos,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,benign,outside_attack_steps,outside,24
+santos,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,unclear,,outside,1
+santos,aminer:16,AMiner: New login parameter combination in Audit logs.,benign,outside_attack_steps,outside,3
+santos,aminer:16,AMiner: New login parameter combination in Audit logs.,unclear,,inside,1
+santos,aminer:16,AMiner: New login parameter combination in Audit logs.,unclear,,outside,4
+santos,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+santos,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+santos,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,unclear,,outside,1
+santos,aminer:18,AMiner: New user_start parameter combination in Audit logs.,attack,privilege_escalation,inside,3
+santos,aminer:18,AMiner: New user_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,3
+santos,aminer:18,AMiner: New user_start parameter combination in Audit logs.,unclear,,inside,1
+santos,aminer:18,AMiner: New user_start parameter combination in Audit logs.,unclear,,outside,5
+santos,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+santos,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,benign,outside_attack_steps,outside,13
+santos,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,unclear,,inside,1
+santos,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,unclear,,outside,4
+santos,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+santos,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,benign,outside_attack_steps,outside,11
+santos,aminer:21,AMiner: New user_login parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+santos,aminer:21,AMiner: New user_login parameter combination in Audit logs.,unclear,,outside,2
+santos,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+santos,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,benign,outside_attack_steps,outside,4
+santos,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,unclear,,outside,2
+santos,aminer:23,AMiner: New user_end parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+santos,aminer:23,AMiner: New user_end parameter combination in Audit logs.,benign,outside_attack_steps,outside,4
+santos,aminer:23,AMiner: New user_end parameter combination in Audit logs.,unclear,,outside,2
+santos,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+santos,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+santos,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,unclear,,outside,1
+santos,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+santos,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,benign,outside_attack_steps,outside,3
+santos,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,unclear,,inside,1
+santos,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,unclear,,outside,4
+santos,aminer:26,AMiner: New apparmor parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+santos,aminer:27,AMiner: New ip address in DNS logs.,attack,dns_theft,outside,4
+santos,aminer:27,AMiner: New ip address in DNS logs.,benign,outside_attack_steps,outside,59
+santos,aminer:27,AMiner: New ip address in DNS logs.,unclear,,outside,25
+santos,aminer:28,AMiner: New query record in DNS logs.,attack,dns_theft,outside,1
+santos,aminer:28,AMiner: New query record in DNS logs.,benign,outside_attack_steps,outside,5
+santos,aminer:29,AMiner: New characters in DNS domain.,attack,dns_theft,outside,1
+santos,aminer:3,AMiner: New event type.,attack,dns_theft,inside,1
+santos,aminer:3,AMiner: New event type.,attack,dns_theft,outside,3
+santos,aminer:3,AMiner: New event type.,attack,privilege_escalation,inside,11
+santos,aminer:3,AMiner: New event type.,attack,service_probe,inside,29
+santos,aminer:3,AMiner: New event type.,attack,web_scan_error_log,inside,42
+santos,aminer:3,AMiner: New event type.,benign,outside_attack_steps,outside,123
+santos,aminer:3,AMiner: New event type.,unclear,,inside,9
+santos,aminer:3,AMiner: New event type.,unclear,,outside,20
+santos,aminer:30,AMiner: High entropy in DNS domain.,attack,dns_theft,outside,1
+santos,aminer:30,AMiner: High entropy in DNS domain.,benign,outside_attack_steps,outside,163
+santos,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,attack,dns_theft,outside,2
+santos,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,unclear,,outside,26
+santos,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,attack,dns_theft,outside,5
+santos,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,unclear,,outside,53
+santos,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,attack,dns_theft,outside,5
+santos,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,unclear,,inside,1
+santos,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,unclear,,outside,31
+santos,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,attack,dns_theft,outside,2
+santos,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,unclear,,outside,11
+santos,aminer:35,AMiner: CPU value out of expected range in monitoring logs.,attack,password_cracking_cpu,inside,1
+santos,aminer:35,AMiner: CPU value out of expected range in monitoring logs.,benign,outside_attack_steps,outside,18
+santos,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,attack,password_cracking_cpu,inside,1
+santos,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,benign,outside_attack_steps,outside,6
+santos,aminer:4,AMiner: New status code in Apache Access log.,attack,web_scan,inside,15
+santos,aminer:4,AMiner: New status code in Apache Access log.,benign,outside_attack_steps,outside,12
+santos,aminer:5,AMiner: New request method in Apache Access log.,attack,web_scan,inside,3266
+santos,aminer:5,AMiner: New request method in Apache Access log.,benign,outside_attack_steps,outside,8
+santos,aminer:6,AMiner: High entropy in Apache Access request.,attack,webshell_command,inside,4
+santos,aminer:6,AMiner: High entropy in Apache Access request.,benign,outside_attack_steps,outside,4
+santos,aminer:7,AMiner: New characters in Apache Access request.,attack,web_scan,inside,33
+santos,aminer:7,AMiner: New characters in Apache Access request.,benign,outside_attack_steps,outside,90
+santos,aminer:8,AMiner: High entropy in Apache Access referer.,benign,outside_attack_steps,outside,2
+santos,aminer:9,AMiner: New characters in Apache Access referer.,benign,outside_attack_steps,outside,11
+santos,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,during_attack_usual_traffic,inside,10
+santos,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,outside_attack_steps,outside,610
+santos,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,unclear,,inside,10
+santos,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,attack,web_scan,inside,15
+santos,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,unclear,,inside,15
+santos,suricata:2025105,ET INFO DNS Query for Suspicious .ga Domain,benign,outside_attack_steps,outside,4
+santos,suricata:2025109,ET INFO Suspicious Domain (*.ga) in TLS SNI,benign,outside_attack_steps,outside,4
+santos,suricata:2027757,ET DNS Query for .to TLD,benign,outside_attack_steps,outside,12
+santos,suricata:2027758,ET DNS Query for .cc TLD,benign,outside_attack_steps,outside,36
+santos,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,benign,during_attack_usual_traffic,outside,472
+santos,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,benign,outside_attack_steps,outside,50962
+santos,suricata:2027865,ET INFO Observed DNS Query to .cloud TLD,benign,outside_attack_steps,outside,42
+santos,suricata:2027865,ET INFO Observed DNS Query to .cloud TLD,unclear,,inside,4
+santos,suricata:2029706,ET HUNTING Possible COVID-19 Domain in SSL Certificate M2,benign,outside_attack_steps,outside,94
+santos,suricata:2029707,ET HUNTING Suspicious TLS SNI Request for Possible COVID-19 Domain M1,benign,outside_attack_steps,outside,40
+santos,suricata:2029707,ET HUNTING Suspicious TLS SNI Request for Possible COVID-19 Domain M1,unclear,,outside,2
+santos,suricata:2029709,ET HUNTING Suspicious Domain Request for Possible COVID-19 Domain M1,benign,during_attack_usual_traffic,outside,4
+santos,suricata:2029709,ET HUNTING Suspicious Domain Request for Possible COVID-19 Domain M1,benign,outside_attack_steps,outside,50
+santos,suricata:2220000,SURICATA SMTP invalid reply,unclear,,inside,4
+santos,suricata:2220006,SURICATA SMTP no server welcome message,unclear,,inside,4
+santos,suricata:2221001,SURICATA HTTP gzip decompression failed,benign,outside_attack_steps,outside,4
+santos,suricata:2221004,SURICATA HTTP invalid response chunk len,benign,outside_attack_steps,outside,4
+santos,suricata:2221010,SURICATA HTTP unable to match response to request,benign,outside_attack_steps,outside,84
+santos,suricata:2221010,SURICATA HTTP unable to match response to request,unclear,,inside,8
+santos,suricata:2221010,SURICATA HTTP unable to match response to request,unclear,,outside,16
+santos,suricata:2230000,SURICATA TLS invalid SSLv2 header,unclear,,inside,4
+santos,suricata:2230002,SURICATA TLS invalid record type,unclear,,inside,4
+santos,suricata:2230003,SURICATA TLS invalid handshake message,benign,during_attack_usual_traffic,inside,68
+santos,suricata:2230003,SURICATA TLS invalid handshake message,benign,during_attack_usual_traffic,outside,112
+santos,suricata:2230003,SURICATA TLS invalid handshake message,benign,outside_attack_steps,outside,17056
+santos,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,inside,304
+santos,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,outside,304
+santos,suricata:2230010,SURICATA TLS invalid record/traffic,benign,during_attack_usual_traffic,inside,68
+santos,suricata:2230010,SURICATA TLS invalid record/traffic,benign,during_attack_usual_traffic,outside,112
+santos,suricata:2230010,SURICATA TLS invalid record/traffic,benign,outside_attack_steps,outside,17056
+santos,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,inside,312
+santos,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,outside,304
+santos,suricata:2230027,SURICATA TLS certificate invalid der,benign,outside_attack_steps,outside,8
+santos,suricata:2240001,SURICATA DNS Unsolicited response,benign,outside_attack_steps,outside,2
+santos,wazuh:2501,syslog: User authentication failure.,benign,during_attack_user_mistypes_password,inside,2
+santos,wazuh:2501,syslog: User authentication failure.,benign,during_attack_user_mistypes_password,outside,2
+santos,wazuh:2501,syslog: User authentication failure.,benign,outside_attack_steps,outside,54
+santos,wazuh:2501,syslog: User authentication failure.,unclear,,inside,2
+santos,wazuh:30305,Apache: Attempt to access forbidden file or directory.,attack,web_scan_error_log,inside,7
+santos,wazuh:30306,Apache: Attempt to access forbidden directory index.,attack,web_scan_error_log,inside,1
+santos,wazuh:31101,Web server 400 error code.,attack,web_scan,inside,7163
+santos,wazuh:31104,Common web attack.,attack,web_scan,inside,2
+santos,wazuh:31122,Web server 500 error code (Internal Error).,attack,web_scan,inside,2
+santos,wazuh:31122,Web server 500 error code (Internal Error).,benign,outside_attack_steps,outside,2
+santos,wazuh:31151,Multiple web server 400 error codes from same source ip.,attack,web_scan,inside,551
+santos,wazuh:31509,CMS (WordPress or Joomla) login attempt.,benign,outside_attack_steps,outside,15
+santos,wazuh:31509,CMS (WordPress or Joomla) login attempt.,unclear,,inside,1
+santos,wazuh:31516,Suspicious URL access.,attack,web_scan,inside,12
+santos,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,inside,16
+santos,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,outside,10
+santos,wazuh:52507,ClamAV database update,benign,outside_attack_steps,outside,734
+santos,wazuh:5304,User successfully changed UID.,unclear,,inside,1
+santos,wazuh:5402,Successful sudo to ROOT executed.,attack,privilege_escalation,inside,2
+santos,wazuh:5403,First time user executed sudo.,attack,privilege_escalation,inside,1
+santos,wazuh:5403,First time user executed sudo.,unclear,,outside,1
+santos,wazuh:5501,PAM: Login session opened.,attack,privilege_escalation,inside,2
+santos,wazuh:5501,PAM: Login session opened.,unclear,,inside,2
+santos,wazuh:5501,PAM: Login session opened.,unclear,,outside,5
+santos,wazuh:5502,PAM: Login session closed.,attack,privilege_escalation,inside,2
+santos,wazuh:5502,PAM: Login session closed.,benign,outside_attack_steps,outside,2
+santos,wazuh:5502,PAM: Login session closed.,unclear,,outside,3
+santos,wazuh:5503,PAM: User login failed.,benign,during_attack_user_mistypes_password,inside,1
+santos,wazuh:5503,PAM: User login failed.,benign,during_attack_user_mistypes_password,outside,1
+santos,wazuh:5503,PAM: User login failed.,benign,outside_attack_steps,outside,34
+santos,wazuh:5503,PAM: User login failed.,unclear,,inside,1
+santos,wazuh:5551,PAM: Multiple failed logins in a small period of time.,benign,outside_attack_steps,outside,1
+santos,wazuh:5706,sshd: insecure connection attempt (scan).,attack,service_probe,inside,4
+santos,wazuh:5706,sshd: insecure connection attempt (scan).,unclear,,inside,1
+santos,wazuh:5715,sshd: authentication success.,unclear,,outside,2
+santos,wazuh:80730,Auditd: SELinux permission check.,benign,outside_attack_steps,outside,4
+santos,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,inside,957
+santos,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,outside,918
+santos,wazuh:9701,Dovecot Authentication Success.,benign,outside_attack_steps,outside,27672
+santos,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,during_attack_user_mistypes_password,inside,3
+santos,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,during_attack_user_mistypes_password,outside,3
+santos,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,outside_attack_steps,outside,87
+santos,wazuh:9705,Dovecot Invalid User Login Attempt.,unclear,,inside,3
+shaw,aminer:10,AMiner: High entropy in Apache Access user agent.,benign,outside_attack_steps,outside,2
+shaw,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,benign,outside_attack_steps,outside,21
+shaw,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,unclear,,inside,1
+shaw,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,unclear,,inside,1
+shaw,aminer:13,AMiner: New syscall parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+shaw,aminer:14,AMiner: New service_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,20
+shaw,aminer:14,AMiner: New service_start parameter combination in Audit logs.,unclear,,inside,2
+shaw,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,attack,theft_service_stopped,inside,1
+shaw,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,benign,outside_attack_steps,outside,20
+shaw,aminer:16,AMiner: New login parameter combination in Audit logs.,benign,outside_attack_steps,outside,7
+shaw,aminer:16,AMiner: New login parameter combination in Audit logs.,unclear,,inside,1
+shaw,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+shaw,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+shaw,aminer:18,AMiner: New user_start parameter combination in Audit logs.,attack,privilege_escalation,inside,3
+shaw,aminer:18,AMiner: New user_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,7
+shaw,aminer:18,AMiner: New user_start parameter combination in Audit logs.,unclear,,inside,1
+shaw,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+shaw,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,benign,outside_attack_steps,outside,93
+shaw,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,unclear,,inside,5
+shaw,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+shaw,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,benign,outside_attack_steps,outside,88
+shaw,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,unclear,,inside,4
+shaw,aminer:21,AMiner: New user_login parameter combination in Audit logs.,benign,outside_attack_steps,outside,4
+shaw,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+shaw,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,benign,outside_attack_steps,outside,6
+shaw,aminer:23,AMiner: New user_end parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+shaw,aminer:23,AMiner: New user_end parameter combination in Audit logs.,benign,outside_attack_steps,outside,6
+shaw,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+shaw,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+shaw,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+shaw,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,benign,outside_attack_steps,outside,9
+shaw,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,unclear,,inside,1
+shaw,aminer:26,AMiner: New apparmor parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+shaw,aminer:27,AMiner: New ip address in DNS logs.,benign,outside_attack_steps,outside,499
+shaw,aminer:27,AMiner: New ip address in DNS logs.,unclear,,inside,93
+shaw,aminer:28,AMiner: New query record in DNS logs.,benign,outside_attack_steps,outside,6
+shaw,aminer:29,AMiner: New characters in DNS domain.,attack,dns_scan,inside,9
+shaw,aminer:29,AMiner: New characters in DNS domain.,benign,outside_attack_steps,outside,114
+shaw,aminer:3,AMiner: New event type.,attack,privilege_escalation,inside,14
+shaw,aminer:3,AMiner: New event type.,attack,web_scan_error_log,inside,33
+shaw,aminer:3,AMiner: New event type.,benign,outside_attack_steps,outside,148
+shaw,aminer:3,AMiner: New event type.,unclear,,inside,4
+shaw,aminer:30,AMiner: High entropy in DNS domain.,benign,outside_attack_steps,outside,1
+shaw,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,unclear,,outside,40
+shaw,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,unclear,,outside,15
+shaw,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,unclear,,outside,36
+shaw,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,unclear,,outside,8
+shaw,aminer:35,AMiner: CPU value out of expected range in monitoring logs.,attack,password_cracking_cpu,inside,1
+shaw,aminer:35,AMiner: CPU value out of expected range in monitoring logs.,benign,outside_attack_steps,outside,15
+shaw,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,attack,password_cracking_cpu,inside,1
+shaw,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,benign,outside_attack_steps,outside,37
+shaw,aminer:4,AMiner: New status code in Apache Access log.,attack,web_scan,inside,17
+shaw,aminer:4,AMiner: New status code in Apache Access log.,benign,outside_attack_steps,outside,10
+shaw,aminer:5,AMiner: New request method in Apache Access log.,attack,web_scan,inside,731
+shaw,aminer:5,AMiner: New request method in Apache Access log.,benign,outside_attack_steps,outside,8
+shaw,aminer:6,AMiner: High entropy in Apache Access request.,attack,webshell_command,inside,4
+shaw,aminer:6,AMiner: High entropy in Apache Access request.,benign,outside_attack_steps,outside,7
+shaw,aminer:7,AMiner: New characters in Apache Access request.,attack,web_scan,inside,31
+shaw,aminer:7,AMiner: New characters in Apache Access request.,benign,outside_attack_steps,outside,24
+shaw,aminer:8,AMiner: High entropy in Apache Access referer.,benign,outside_attack_steps,outside,2
+shaw,aminer:9,AMiner: New characters in Apache Access referer.,benign,outside_attack_steps,outside,16
+shaw,suricata:2001569,ET SCAN Behavioral Unusual Port 445 traffic Potential Scan or Infection,benign,outside_attack_steps,outside,4
+shaw,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,outside_attack_steps,outside,1032
+shaw,suricata:2025105,ET INFO DNS Query for Suspicious .ga Domain,benign,outside_attack_steps,outside,8
+shaw,suricata:2025109,ET INFO Suspicious Domain (*.ga) in TLS SNI,benign,outside_attack_steps,outside,8
+shaw,suricata:2027757,ET DNS Query for .to TLD,benign,outside_attack_steps,outside,30
+shaw,suricata:2027865,ET INFO Observed DNS Query to .cloud TLD,benign,outside_attack_steps,outside,190
+shaw,suricata:2221001,SURICATA HTTP gzip decompression failed,benign,outside_attack_steps,outside,4
+shaw,suricata:2221004,SURICATA HTTP invalid response chunk len,benign,outside_attack_steps,outside,4
+shaw,suricata:2230003,SURICATA TLS invalid handshake message,benign,outside_attack_steps,outside,15856
+shaw,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,inside,204
+shaw,suricata:2230010,SURICATA TLS invalid record/traffic,benign,outside_attack_steps,outside,15856
+shaw,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,inside,204
+shaw,wazuh:2501,syslog: User authentication failure.,benign,outside_attack_steps,outside,58
+shaw,wazuh:30305,Apache: Attempt to access forbidden file or directory.,attack,web_scan_error_log,inside,7
+shaw,wazuh:30306,Apache: Attempt to access forbidden directory index.,attack,web_scan_error_log,inside,1
+shaw,wazuh:31101,Web server 400 error code.,attack,web_scan,inside,4796
+shaw,wazuh:31101,Web server 400 error code.,benign,outside_attack_steps,outside,60
+shaw,wazuh:31101,Web server 400 error code.,unclear,,inside,2
+shaw,wazuh:31101,Web server 400 error code.,unclear,,outside,2
+shaw,wazuh:31104,Common web attack.,attack,web_scan,inside,2
+shaw,wazuh:31122,Web server 500 error code (Internal Error).,attack,web_scan,inside,2
+shaw,wazuh:31151,Multiple web server 400 error codes from same source ip.,attack,web_scan,inside,368
+shaw,wazuh:31509,CMS (WordPress or Joomla) login attempt.,benign,outside_attack_steps,outside,3
+shaw,wazuh:31516,Suspicious URL access.,attack,web_scan,inside,12
+shaw,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,inside,12
+shaw,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,outside,22
+shaw,wazuh:52507,ClamAV database update,benign,outside_attack_steps,outside,1257
+shaw,wazuh:5304,User successfully changed UID.,attack,privilege_escalation,inside,1
+shaw,wazuh:5402,Successful sudo to ROOT executed.,attack,privilege_escalation,inside,2
+shaw,wazuh:5403,First time user executed sudo.,attack,privilege_escalation,inside,1
+shaw,wazuh:5501,PAM: Login session opened.,attack,privilege_escalation,inside,3
+shaw,wazuh:5501,PAM: Login session opened.,benign,outside_attack_steps,outside,4
+shaw,wazuh:5501,PAM: Login session opened.,unclear,,inside,1
+shaw,wazuh:5502,PAM: Login session closed.,attack,privilege_escalation,inside,2
+shaw,wazuh:5502,PAM: Login session closed.,benign,outside_attack_steps,outside,4
+shaw,wazuh:5503,PAM: User login failed.,benign,outside_attack_steps,outside,178
+shaw,wazuh:5551,PAM: Multiple failed logins in a small period of time.,benign,outside_attack_steps,outside,17
+shaw,wazuh:5706,sshd: insecure connection attempt (scan).,unclear,,inside,1
+shaw,wazuh:5715,sshd: authentication success.,benign,outside_attack_steps,outside,3
+shaw,wazuh:80730,Auditd: SELinux permission check.,benign,outside_attack_steps,outside,4
+shaw,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,inside,345
+shaw,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,outside,264
+shaw,wazuh:9701,Dovecot Authentication Success.,benign,outside_attack_steps,outside,27471
+shaw,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,outside_attack_steps,outside,224
+shaw,wazuh:9751,Dovecot brute force attack (multiple auth failures).,benign,outside_attack_steps,outside,10
+wardbeck,aminer:10,AMiner: High entropy in Apache Access user agent.,benign,outside_attack_steps,outside,2
+wardbeck,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,attack,webshell_command,inside,1
+wardbeck,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,benign,outside_attack_steps,outside,12
+wardbeck,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,benign,outside_attack_steps,outside,6
+wardbeck,aminer:13,AMiner: New syscall parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+wardbeck,aminer:14,AMiner: New service_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,28
+wardbeck,aminer:14,AMiner: New service_start parameter combination in Audit logs.,unclear,,inside,1
+wardbeck,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,attack,theft_service_stopped,inside,1
+wardbeck,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,benign,outside_attack_steps,outside,28
+wardbeck,aminer:16,AMiner: New login parameter combination in Audit logs.,benign,outside_attack_steps,outside,19
+wardbeck,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+wardbeck,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,benign,outside_attack_steps,outside,3
+wardbeck,aminer:18,AMiner: New user_start parameter combination in Audit logs.,attack,privilege_escalation,inside,3
+wardbeck,aminer:18,AMiner: New user_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,21
+wardbeck,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+wardbeck,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,benign,outside_attack_steps,outside,159
+wardbeck,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+wardbeck,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,benign,outside_attack_steps,outside,141
+wardbeck,aminer:21,AMiner: New user_login parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+wardbeck,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+wardbeck,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,benign,outside_attack_steps,outside,15
+wardbeck,aminer:23,AMiner: New user_end parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+wardbeck,aminer:23,AMiner: New user_end parameter combination in Audit logs.,benign,outside_attack_steps,outside,15
+wardbeck,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+wardbeck,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,benign,outside_attack_steps,outside,3
+wardbeck,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+wardbeck,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,benign,outside_attack_steps,outside,23
+wardbeck,aminer:26,AMiner: New apparmor parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+wardbeck,aminer:27,AMiner: New ip address in DNS logs.,attack,dns_theft,outside,4
+wardbeck,aminer:27,AMiner: New ip address in DNS logs.,benign,outside_attack_steps,outside,693
+wardbeck,aminer:28,AMiner: New query record in DNS logs.,attack,dns_theft,outside,1
+wardbeck,aminer:28,AMiner: New query record in DNS logs.,benign,outside_attack_steps,outside,5
+wardbeck,aminer:29,AMiner: New characters in DNS domain.,attack,dns_theft,outside,2
+wardbeck,aminer:3,AMiner: New event type.,attack,dns_theft,outside,3
+wardbeck,aminer:3,AMiner: New event type.,attack,privilege_escalation,inside,14
+wardbeck,aminer:3,AMiner: New event type.,attack,service_probe,inside,107
+wardbeck,aminer:3,AMiner: New event type.,attack,web_scan_error_log,inside,33
+wardbeck,aminer:3,AMiner: New event type.,benign,outside_attack_steps,outside,125
+wardbeck,aminer:30,AMiner: High entropy in DNS domain.,attack,dns_theft,outside,1
+wardbeck,aminer:30,AMiner: High entropy in DNS domain.,benign,outside_attack_steps,outside,506
+wardbeck,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,attack,dns_theft,outside,6
+wardbeck,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,unclear,,inside,2
+wardbeck,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,unclear,,outside,31
+wardbeck,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,attack,dns_theft,outside,4
+wardbeck,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,unclear,,inside,3
+wardbeck,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,unclear,,outside,25
+wardbeck,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,attack,dns_theft,outside,3
+wardbeck,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,unclear,,inside,1
+wardbeck,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,unclear,,outside,70
+wardbeck,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,attack,dns_theft,outside,1
+wardbeck,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,unclear,,outside,30
+wardbeck,aminer:35,AMiner: CPU value out of expected range in monitoring logs.,attack,password_cracking_cpu,inside,1
+wardbeck,aminer:35,AMiner: CPU value out of expected range in monitoring logs.,benign,outside_attack_steps,outside,20
+wardbeck,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,attack,password_cracking_cpu,inside,1
+wardbeck,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,benign,outside_attack_steps,outside,15
+wardbeck,aminer:4,AMiner: New status code in Apache Access log.,attack,web_scan,inside,17
+wardbeck,aminer:4,AMiner: New status code in Apache Access log.,benign,outside_attack_steps,outside,10
+wardbeck,aminer:5,AMiner: New request method in Apache Access log.,attack,web_scan,inside,741
+wardbeck,aminer:5,AMiner: New request method in Apache Access log.,benign,outside_attack_steps,outside,8
+wardbeck,aminer:6,AMiner: High entropy in Apache Access request.,attack,webshell_command,inside,3
+wardbeck,aminer:6,AMiner: High entropy in Apache Access request.,benign,outside_attack_steps,outside,5
+wardbeck,aminer:7,AMiner: New characters in Apache Access request.,attack,web_scan,inside,31
+wardbeck,aminer:7,AMiner: New characters in Apache Access request.,benign,outside_attack_steps,outside,21
+wardbeck,aminer:8,AMiner: High entropy in Apache Access referer.,benign,outside_attack_steps,outside,2
+wardbeck,aminer:9,AMiner: New characters in Apache Access referer.,benign,outside_attack_steps,outside,11
+wardbeck,suricata:2011802,ET DNS DNS Lookup for localhost.DOMAIN.TLD,benign,outside_attack_steps,outside,8
+wardbeck,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,during_attack_usual_traffic,inside,10
+wardbeck,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,during_attack_usual_traffic,outside,10
+wardbeck,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,outside_attack_steps,outside,778
+wardbeck,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,unclear,,inside,10
+wardbeck,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,unclear,,outside,10
+wardbeck,suricata:2014169,ET DNS Query for .su TLD (Soviet Union) Often Malware Related,benign,outside_attack_steps,outside,4
+wardbeck,suricata:2016149,ET INFO Session Traversal Utilities for NAT (STUN Binding Request),benign,outside_attack_steps,outside,2
+wardbeck,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,attack,web_scan,inside,9
+wardbeck,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,unclear,,inside,9
+wardbeck,suricata:2025105,ET INFO DNS Query for Suspicious .ga Domain,benign,outside_attack_steps,outside,4
+wardbeck,suricata:2025109,ET INFO Suspicious Domain (*.ga) in TLS SNI,benign,outside_attack_steps,outside,4
+wardbeck,suricata:2027757,ET DNS Query for .to TLD,benign,outside_attack_steps,outside,8
+wardbeck,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,benign,outside_attack_steps,outside,12
+wardbeck,suricata:2027865,ET INFO Observed DNS Query to .cloud TLD,benign,outside_attack_steps,outside,76
+wardbeck,suricata:2029340,ET INFO TLS Handshake Failure,benign,outside_attack_steps,outside,18
+wardbeck,suricata:2220000,SURICATA SMTP invalid reply,unclear,,inside,4
+wardbeck,suricata:2220006,SURICATA SMTP no server welcome message,unclear,,inside,4
+wardbeck,suricata:2221001,SURICATA HTTP gzip decompression failed,benign,outside_attack_steps,outside,12
+wardbeck,suricata:2221010,SURICATA HTTP unable to match response to request,benign,outside_attack_steps,outside,88
+wardbeck,suricata:2230000,SURICATA TLS invalid SSLv2 header,unclear,,inside,4
+wardbeck,suricata:2230002,SURICATA TLS invalid record type,unclear,,inside,4
+wardbeck,suricata:2230003,SURICATA TLS invalid handshake message,benign,during_attack_usual_traffic,inside,24
+wardbeck,suricata:2230003,SURICATA TLS invalid handshake message,benign,during_attack_usual_traffic,outside,80
+wardbeck,suricata:2230003,SURICATA TLS invalid handshake message,benign,outside_attack_steps,outside,23386
+wardbeck,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,inside,152
+wardbeck,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,outside,320
+wardbeck,suricata:2230010,SURICATA TLS invalid record/traffic,benign,during_attack_usual_traffic,inside,24
+wardbeck,suricata:2230010,SURICATA TLS invalid record/traffic,benign,during_attack_usual_traffic,outside,80
+wardbeck,suricata:2230010,SURICATA TLS invalid record/traffic,benign,outside_attack_steps,outside,23386
+wardbeck,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,inside,160
+wardbeck,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,outside,320
+wardbeck,wazuh:2501,syslog: User authentication failure.,benign,outside_attack_steps,outside,48
+wardbeck,wazuh:30305,Apache: Attempt to access forbidden file or directory.,attack,web_scan_error_log,inside,7
+wardbeck,wazuh:30306,Apache: Attempt to access forbidden directory index.,attack,web_scan_error_log,inside,1
+wardbeck,wazuh:31101,Web server 400 error code.,attack,web_scan,inside,4817
+wardbeck,wazuh:31101,Web server 400 error code.,benign,outside_attack_steps,outside,134
+wardbeck,wazuh:31104,Common web attack.,attack,web_scan,inside,2
+wardbeck,wazuh:31122,Web server 500 error code (Internal Error).,attack,web_scan,inside,2
+wardbeck,wazuh:31151,Multiple web server 400 error codes from same source ip.,attack,web_scan,inside,370
+wardbeck,wazuh:31509,CMS (WordPress or Joomla) login attempt.,attack,web_scan,inside,9
+wardbeck,wazuh:31509,CMS (WordPress or Joomla) login attempt.,benign,outside_attack_steps,outside,99
+wardbeck,wazuh:31510,CMS (WordPress or Joomla) brute force attempt.,attack,web_scan,inside,1
+wardbeck,wazuh:31516,Suspicious URL access.,attack,web_scan,inside,12
+wardbeck,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,inside,18
+wardbeck,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,outside,10
+wardbeck,wazuh:52507,ClamAV database update,benign,outside_attack_steps,outside,1052
+wardbeck,wazuh:5304,User successfully changed UID.,attack,privilege_escalation,inside,1
+wardbeck,wazuh:5402,Successful sudo to ROOT executed.,attack,privilege_escalation,inside,2
+wardbeck,wazuh:5402,Successful sudo to ROOT executed.,benign,outside_attack_steps,outside,1
+wardbeck,wazuh:5403,First time user executed sudo.,attack,privilege_escalation,inside,1
+wardbeck,wazuh:5403,First time user executed sudo.,benign,outside_attack_steps,outside,1
+wardbeck,wazuh:5501,PAM: Login session opened.,attack,privilege_escalation,inside,3
+wardbeck,wazuh:5501,PAM: Login session opened.,benign,outside_attack_steps,outside,24
+wardbeck,wazuh:5501,PAM: Login session opened.,unclear,,inside,1
+wardbeck,wazuh:5502,PAM: Login session closed.,attack,privilege_escalation,inside,2
+wardbeck,wazuh:5502,PAM: Login session closed.,benign,outside_attack_steps,outside,18
+wardbeck,wazuh:5503,PAM: User login failed.,benign,outside_attack_steps,outside,24
+wardbeck,wazuh:5706,sshd: insecure connection attempt (scan).,attack,service_probe,inside,4
+wardbeck,wazuh:5715,sshd: authentication success.,benign,outside_attack_steps,outside,11
+wardbeck,wazuh:80730,Auditd: SELinux permission check.,benign,outside_attack_steps,outside,4
+wardbeck,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,inside,402
+wardbeck,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,outside,618
+wardbeck,wazuh:9701,Dovecot Authentication Success.,benign,outside_attack_steps,outside,31413
+wardbeck,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,outside_attack_steps,outside,72
+wheeler,aminer:10,AMiner: High entropy in Apache Access user agent.,benign,outside_attack_steps,outside,2
+wheeler,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,attack,web_scan,inside,1
+wheeler,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,benign,outside_attack_steps,outside,14
+wheeler,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,unclear,,inside,1
+wheeler,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,unclear,,outside,1
+wheeler,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,unclear,,outside,1
+wheeler,aminer:13,AMiner: New syscall parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+wheeler,aminer:14,AMiner: New service_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,18
+wheeler,aminer:14,AMiner: New service_start parameter combination in Audit logs.,unclear,,inside,1
+wheeler,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,attack,theft_service_stopped,inside,1
+wheeler,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,benign,outside_attack_steps,outside,17
+wheeler,aminer:16,AMiner: New login parameter combination in Audit logs.,benign,outside_attack_steps,outside,4
+wheeler,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+wheeler,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+wheeler,aminer:18,AMiner: New user_start parameter combination in Audit logs.,attack,privilege_escalation,inside,3
+wheeler,aminer:18,AMiner: New user_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,5
+wheeler,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+wheeler,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,benign,outside_attack_steps,outside,17
+wheeler,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+wheeler,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,benign,outside_attack_steps,outside,13
+wheeler,aminer:21,AMiner: New user_login parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+wheeler,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+wheeler,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,benign,outside_attack_steps,outside,3
+wheeler,aminer:23,AMiner: New user_end parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+wheeler,aminer:23,AMiner: New user_end parameter combination in Audit logs.,benign,outside_attack_steps,outside,3
+wheeler,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,attack,privilege_escalation,inside,2
+wheeler,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+wheeler,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+wheeler,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,benign,outside_attack_steps,outside,5
+wheeler,aminer:26,AMiner: New apparmor parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+wheeler,aminer:27,AMiner: New ip address in DNS logs.,attack,dns_theft,outside,4
+wheeler,aminer:27,AMiner: New ip address in DNS logs.,benign,outside_attack_steps,outside,39
+wheeler,aminer:28,AMiner: New query record in DNS logs.,attack,dns_theft,outside,1
+wheeler,aminer:28,AMiner: New query record in DNS logs.,benign,outside_attack_steps,outside,5
+wheeler,aminer:29,AMiner: New characters in DNS domain.,attack,dns_theft,outside,3
+wheeler,aminer:3,AMiner: New event type.,attack,dns_theft,outside,3
+wheeler,aminer:3,AMiner: New event type.,attack,privilege_escalation,inside,11
+wheeler,aminer:3,AMiner: New event type.,attack,service_probe,inside,59
+wheeler,aminer:3,AMiner: New event type.,attack,web_scan_error_log,inside,1341
+wheeler,aminer:3,AMiner: New event type.,benign,outside_attack_steps,outside,302
+wheeler,aminer:3,AMiner: New event type.,unclear,,inside,37
+wheeler,aminer:30,AMiner: High entropy in DNS domain.,attack,dns_theft,outside,1
+wheeler,aminer:30,AMiner: High entropy in DNS domain.,benign,outside_attack_steps,outside,156
+wheeler,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,attack,dns_theft,outside,6
+wheeler,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,unclear,,outside,33
+wheeler,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,attack,dns_theft,outside,3
+wheeler,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,unclear,,inside,3
+wheeler,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,unclear,,outside,55
+wheeler,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,attack,dns_theft,outside,6
+wheeler,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,unclear,,inside,1
+wheeler,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,unclear,,outside,30
+wheeler,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,attack,dns_theft,outside,3
+wheeler,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,unclear,,outside,12
+wheeler,aminer:35,AMiner: CPU value out of expected range in monitoring logs.,benign,outside_attack_steps,outside,19
+wheeler,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,benign,outside_attack_steps,outside,10
+wheeler,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,unclear,,inside,1
+wheeler,aminer:4,AMiner: New status code in Apache Access log.,attack,web_scan,inside,752
+wheeler,aminer:4,AMiner: New status code in Apache Access log.,benign,outside_attack_steps,outside,10
+wheeler,aminer:4,AMiner: New status code in Apache Access log.,unclear,,inside,12
+wheeler,aminer:5,AMiner: New request method in Apache Access log.,attack,web_scan,inside,6629
+wheeler,aminer:5,AMiner: New request method in Apache Access log.,benign,outside_attack_steps,outside,8
+wheeler,aminer:6,AMiner: High entropy in Apache Access request.,attack,webshell_command,inside,3
+wheeler,aminer:6,AMiner: High entropy in Apache Access request.,benign,outside_attack_steps,outside,14
+wheeler,aminer:7,AMiner: New characters in Apache Access request.,attack,web_scan,inside,2486
+wheeler,aminer:7,AMiner: New characters in Apache Access request.,benign,outside_attack_steps,outside,24
+wheeler,aminer:8,AMiner: High entropy in Apache Access referer.,benign,outside_attack_steps,outside,2
+wheeler,aminer:9,AMiner: New characters in Apache Access referer.,benign,outside_attack_steps,outside,10
+wheeler,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,during_attack_usual_traffic,inside,8
+wheeler,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,during_attack_usual_traffic,outside,22
+wheeler,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,outside_attack_steps,outside,794
+wheeler,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,unclear,,inside,12
+wheeler,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,unclear,,outside,22
+wheeler,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,attack,web_scan,inside,24
+wheeler,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,unclear,,inside,24
+wheeler,suricata:2027757,ET DNS Query for .to TLD,benign,outside_attack_steps,outside,98
+wheeler,suricata:2027758,ET DNS Query for .cc TLD,benign,outside_attack_steps,outside,48
+wheeler,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,benign,during_attack_usual_traffic,inside,328
+wheeler,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,benign,during_attack_usual_traffic,outside,613
+wheeler,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,benign,outside_attack_steps,outside,35970
+wheeler,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,unclear,,inside,294
+wheeler,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,unclear,,outside,471
+wheeler,suricata:2027865,ET INFO Observed DNS Query to .cloud TLD,benign,outside_attack_steps,outside,182
+wheeler,suricata:2029340,ET INFO TLS Handshake Failure,benign,outside_attack_steps,outside,2
+wheeler,suricata:2220000,SURICATA SMTP invalid reply,unclear,,inside,4
+wheeler,suricata:2220006,SURICATA SMTP no server welcome message,unclear,,inside,4
+wheeler,suricata:2221001,SURICATA HTTP gzip decompression failed,benign,outside_attack_steps,outside,12
+wheeler,suricata:2221010,SURICATA HTTP unable to match response to request,benign,outside_attack_steps,outside,14
+wheeler,suricata:2221010,SURICATA HTTP unable to match response to request,unclear,,inside,8
+wheeler,suricata:2230000,SURICATA TLS invalid SSLv2 header,unclear,,inside,4
+wheeler,suricata:2230003,SURICATA TLS invalid handshake message,benign,during_attack_usual_traffic,inside,148
+wheeler,suricata:2230003,SURICATA TLS invalid handshake message,benign,during_attack_usual_traffic,outside,642
+wheeler,suricata:2230003,SURICATA TLS invalid handshake message,benign,outside_attack_steps,outside,47913
+wheeler,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,inside,186
+wheeler,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,outside,282
+wheeler,suricata:2230010,SURICATA TLS invalid record/traffic,benign,during_attack_usual_traffic,inside,148
+wheeler,suricata:2230010,SURICATA TLS invalid record/traffic,benign,during_attack_usual_traffic,outside,642
+wheeler,suricata:2230010,SURICATA TLS invalid record/traffic,benign,outside_attack_steps,outside,47912
+wheeler,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,inside,190
+wheeler,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,outside,282
+wheeler,wazuh:2501,syslog: User authentication failure.,benign,outside_attack_steps,outside,72
+wheeler,wazuh:30305,Apache: Attempt to access forbidden file or directory.,attack,web_scan_error_log,inside,568
+wheeler,wazuh:30305,Apache: Attempt to access forbidden file or directory.,unclear,,inside,12
+wheeler,wazuh:30306,Apache: Attempt to access forbidden directory index.,attack,web_scan_error_log,inside,83
+wheeler,wazuh:31101,Web server 400 error code.,attack,web_scan,inside,387534
+wheeler,wazuh:31101,Web server 400 error code.,benign,outside_attack_steps,outside,4
+wheeler,wazuh:31101,Web server 400 error code.,unclear,,inside,12
+wheeler,wazuh:31104,Common web attack.,attack,web_scan,inside,172
+wheeler,wazuh:31122,Web server 500 error code (Internal Error).,attack,web_scan,inside,5
+wheeler,wazuh:31151,Multiple web server 400 error codes from same source ip.,attack,web_scan,inside,30503
+wheeler,wazuh:31509,CMS (WordPress or Joomla) login attempt.,attack,web_scan,inside,9
+wheeler,wazuh:31509,CMS (WordPress or Joomla) login attempt.,benign,outside_attack_steps,outside,1
+wheeler,wazuh:31510,CMS (WordPress or Joomla) brute force attempt.,attack,web_scan,inside,1
+wheeler,wazuh:31516,Suspicious URL access.,attack,web_scan,inside,444
+wheeler,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,inside,10
+wheeler,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,outside,40
+wheeler,wazuh:52507,ClamAV database update,benign,outside_attack_steps,outside,1150
+wheeler,wazuh:5304,User successfully changed UID.,unclear,,inside,1
+wheeler,wazuh:5402,Successful sudo to ROOT executed.,attack,privilege_escalation,inside,2
+wheeler,wazuh:5403,First time user executed sudo.,attack,privilege_escalation,inside,1
+wheeler,wazuh:5501,PAM: Login session opened.,attack,privilege_escalation,inside,2
+wheeler,wazuh:5501,PAM: Login session opened.,benign,outside_attack_steps,outside,2
+wheeler,wazuh:5501,PAM: Login session opened.,unclear,,inside,1
+wheeler,wazuh:5502,PAM: Login session closed.,attack,privilege_escalation,inside,2
+wheeler,wazuh:5503,PAM: User login failed.,benign,outside_attack_steps,outside,97
+wheeler,wazuh:5551,PAM: Multiple failed logins in a small period of time.,benign,outside_attack_steps,outside,4
+wheeler,wazuh:5706,sshd: insecure connection attempt (scan).,attack,service_probe,inside,6
+wheeler,wazuh:5715,sshd: authentication success.,benign,outside_attack_steps,outside,1
+wheeler,wazuh:80730,Auditd: SELinux permission check.,benign,outside_attack_steps,outside,24
+wheeler,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,inside,231
+wheeler,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,outside,1122
+wheeler,wazuh:9701,Dovecot Authentication Success.,benign,outside_attack_steps,outside,44358
+wheeler,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,outside_attack_steps,outside,161
+wheeler,wazuh:9751,Dovecot brute force attack (multiple auth failures).,benign,outside_attack_steps,outside,1
+wilson,aminer:10,AMiner: High entropy in Apache Access user agent.,benign,outside_attack_steps,outside,2
+wilson,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,benign,outside_attack_steps,outside,11
+wilson,aminer:11,AMiner: Unusual occurrence frequencies of Apache Access request methods.,unclear,,inside,3
+wilson,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,benign,outside_attack_steps,outside,6
+wilson,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,unclear,,inside,1
+wilson,aminer:12,AMiner: Unusual occurrence frequencies of Apache Access logs.,unclear,,outside,1
+wilson,aminer:13,AMiner: New syscall parameter combination in Audit logs.,benign,outside_attack_steps,outside,1
+wilson,aminer:13,AMiner: New syscall parameter combination in Audit logs.,unclear,,inside,1
+wilson,aminer:14,AMiner: New service_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,26
+wilson,aminer:14,AMiner: New service_start parameter combination in Audit logs.,unclear,,inside,1
+wilson,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,attack,theft_service_stopped,inside,1
+wilson,aminer:15,AMiner: New service_stop parameter combination in Audit logs.,benign,outside_attack_steps,outside,28
+wilson,aminer:16,AMiner: New login parameter combination in Audit logs.,benign,outside_attack_steps,outside,6
+wilson,aminer:17,AMiner: New cred_refr parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+wilson,aminer:18,AMiner: New user_start parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+wilson,aminer:18,AMiner: New user_start parameter combination in Audit logs.,benign,outside_attack_steps,outside,8
+wilson,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+wilson,aminer:19,AMiner: New user_acct parameter combination in Audit logs.,benign,outside_attack_steps,outside,21
+wilson,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+wilson,aminer:20,AMiner: New user_auth parameter combination in Audit logs.,benign,outside_attack_steps,outside,15
+wilson,aminer:21,AMiner: New user_login parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+wilson,aminer:22,AMiner: New cred_disp parameter combination in Audit logs.,benign,outside_attack_steps,outside,8
+wilson,aminer:23,AMiner: New user_end parameter combination in Audit logs.,benign,outside_attack_steps,outside,8
+wilson,aminer:24,AMiner: New user_cmd parameter combination in Audit logs.,benign,outside_attack_steps,outside,4
+wilson,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,attack,privilege_escalation,inside,1
+wilson,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,benign,outside_attack_steps,outside,6
+wilson,aminer:25,AMiner: New cred_acq parameter combination in Audit logs.,unclear,,inside,1
+wilson,aminer:26,AMiner: New apparmor parameter combination in Audit logs.,benign,outside_attack_steps,outside,2
+wilson,aminer:27,AMiner: New ip address in DNS logs.,attack,dns_theft,outside,4
+wilson,aminer:27,AMiner: New ip address in DNS logs.,benign,outside_attack_steps,outside,46
+wilson,aminer:28,AMiner: New query record in DNS logs.,attack,dns_theft,outside,1
+wilson,aminer:28,AMiner: New query record in DNS logs.,benign,outside_attack_steps,outside,5
+wilson,aminer:29,AMiner: New characters in DNS domain.,attack,dns_theft,outside,2
+wilson,aminer:3,AMiner: New event type.,attack,dns_theft,outside,3
+wilson,aminer:3,AMiner: New event type.,attack,service_probe,inside,81
+wilson,aminer:3,AMiner: New event type.,attack,web_scan_error_log,inside,1343
+wilson,aminer:3,AMiner: New event type.,benign,outside_attack_steps,outside,153
+wilson,aminer:3,AMiner: New event type.,unclear,,inside,49
+wilson,aminer:30,AMiner: High entropy in DNS domain.,attack,dns_theft,outside,1
+wilson,aminer:30,AMiner: High entropy in DNS domain.,benign,outside_attack_steps,outside,328
+wilson,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,attack,dns_theft,outside,11
+wilson,aminer:31,AMiner: Unusual occurrence frequencies of query records in DNS logs.,unclear,,outside,30
+wilson,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,attack,dns_theft,outside,3
+wilson,aminer:32,AMiner: Unusual occurrence frequencies of DNS log events.,unclear,,outside,113
+wilson,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,attack,dns_theft,outside,8
+wilson,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,unclear,,inside,1
+wilson,aminer:33,AMiner: Unusual occurrence frequencies of DNS query IPs.,unclear,,outside,50
+wilson,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,attack,dns_theft,outside,3
+wilson,aminer:34,AMiner: Unusual occurrence frequencies of DNS query records.,unclear,,outside,19
+wilson,aminer:35,AMiner: CPU value out of expected range in monitoring logs.,benign,outside_attack_steps,outside,13
+wilson,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,attack,password_cracking_cpu,inside,1
+wilson,aminer:36,AMiner: CPU value deviates from average in monitoring logs.,benign,outside_attack_steps,outside,5
+wilson,aminer:4,AMiner: New status code in Apache Access log.,attack,web_scan,inside,754
+wilson,aminer:4,AMiner: New status code in Apache Access log.,benign,outside_attack_steps,outside,11
+wilson,aminer:4,AMiner: New status code in Apache Access log.,unclear,,inside,12
+wilson,aminer:5,AMiner: New request method in Apache Access log.,attack,web_scan,inside,3183
+wilson,aminer:5,AMiner: New request method in Apache Access log.,benign,outside_attack_steps,outside,8
+wilson,aminer:6,AMiner: High entropy in Apache Access request.,attack,webshell_command,inside,4
+wilson,aminer:6,AMiner: High entropy in Apache Access request.,benign,outside_attack_steps,outside,6
+wilson,aminer:7,AMiner: New characters in Apache Access request.,attack,web_scan,inside,2486
+wilson,aminer:7,AMiner: New characters in Apache Access request.,benign,outside_attack_steps,outside,20
+wilson,aminer:8,AMiner: High entropy in Apache Access referer.,benign,outside_attack_steps,outside,2
+wilson,aminer:9,AMiner: New characters in Apache Access referer.,benign,outside_attack_steps,outside,15
+wilson,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,during_attack_usual_traffic,inside,10
+wilson,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,during_attack_usual_traffic,outside,8
+wilson,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,benign,outside_attack_steps,outside,940
+wilson,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,unclear,,inside,4
+wilson,suricata:2013504,ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,unclear,,outside,16
+wilson,suricata:2016149,ET INFO Session Traversal Utilities for NAT (STUN Binding Request),benign,outside_attack_steps,outside,18
+wilson,suricata:2016150,ET INFO Session Traversal Utilities for NAT (STUN Binding Response),benign,outside_attack_steps,outside,4
+wilson,suricata:2016778,ET DNS Query to a *.pw domain - Likely Hostile,benign,outside_attack_steps,outside,8
+wilson,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,attack,web_scan,inside,27
+wilson,suricata:2024364,ET SCAN Possible Nmap User-Agent Observed,unclear,,inside,27
+wilson,suricata:2025105,ET INFO DNS Query for Suspicious .ga Domain,benign,outside_attack_steps,outside,16
+wilson,suricata:2025109,ET INFO Suspicious Domain (*.ga) in TLS SNI,benign,outside_attack_steps,outside,14
+wilson,suricata:2027757,ET DNS Query for .to TLD,benign,outside_attack_steps,outside,8
+wilson,suricata:2027758,ET DNS Query for .cc TLD,benign,outside_attack_steps,outside,12
+wilson,suricata:2027863,ET INFO Observed DNS Query to .biz TLD,benign,outside_attack_steps,outside,4
+wilson,suricata:2027865,ET INFO Observed DNS Query to .cloud TLD,benign,outside_attack_steps,outside,150
+wilson,suricata:2029340,ET INFO TLS Handshake Failure,benign,outside_attack_steps,outside,4
+wilson,suricata:2220000,SURICATA SMTP invalid reply,unclear,,inside,8
+wilson,suricata:2220006,SURICATA SMTP no server welcome message,unclear,,inside,8
+wilson,suricata:2221001,SURICATA HTTP gzip decompression failed,benign,outside_attack_steps,outside,8
+wilson,suricata:2221004,SURICATA HTTP invalid response chunk len,benign,outside_attack_steps,outside,8
+wilson,suricata:2221004,SURICATA HTTP invalid response chunk len,unclear,,inside,2
+wilson,suricata:2221010,SURICATA HTTP unable to match response to request,benign,outside_attack_steps,outside,362
+wilson,suricata:2230000,SURICATA TLS invalid SSLv2 header,unclear,,inside,8
+wilson,suricata:2230002,SURICATA TLS invalid record type,unclear,,inside,4
+wilson,suricata:2230003,SURICATA TLS invalid handshake message,benign,during_attack_usual_traffic,inside,1438
+wilson,suricata:2230003,SURICATA TLS invalid handshake message,benign,during_attack_usual_traffic,outside,1626
+wilson,suricata:2230003,SURICATA TLS invalid handshake message,benign,outside_attack_steps,outside,60852
+wilson,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,inside,202
+wilson,suricata:2230003,SURICATA TLS invalid handshake message,unclear,,outside,74
+wilson,suricata:2230010,SURICATA TLS invalid record/traffic,benign,during_attack_usual_traffic,inside,1438
+wilson,suricata:2230010,SURICATA TLS invalid record/traffic,benign,during_attack_usual_traffic,outside,1626
+wilson,suricata:2230010,SURICATA TLS invalid record/traffic,benign,outside_attack_steps,outside,60852
+wilson,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,inside,214
+wilson,suricata:2230010,SURICATA TLS invalid record/traffic,unclear,,outside,74
+wilson,suricata:2240001,SURICATA DNS Unsolicited response,benign,outside_attack_steps,outside,2
+wilson,wazuh:2501,syslog: User authentication failure.,benign,during_attack_user_mistypes_password,inside,2
+wilson,wazuh:2501,syslog: User authentication failure.,benign,outside_attack_steps,outside,56
+wilson,wazuh:30305,Apache: Attempt to access forbidden file or directory.,attack,web_scan_error_log,inside,565
+wilson,wazuh:30305,Apache: Attempt to access forbidden file or directory.,unclear,,inside,12
+wilson,wazuh:30306,Apache: Attempt to access forbidden directory index.,attack,web_scan_error_log,inside,84
+wilson,wazuh:31101,Web server 400 error code.,attack,web_scan,inside,395078
+wilson,wazuh:31101,Web server 400 error code.,benign,outside_attack_steps,outside,44
+wilson,wazuh:31101,Web server 400 error code.,unclear,,inside,11
+wilson,wazuh:31104,Common web attack.,attack,web_scan,inside,184
+wilson,wazuh:31122,Web server 500 error code (Internal Error).,attack,web_scan,inside,11
+wilson,wazuh:31151,Multiple web server 400 error codes from same source ip.,attack,web_scan,inside,30547
+wilson,wazuh:31151,Multiple web server 400 error codes from same source ip.,unclear,,inside,1
+wilson,wazuh:31509,CMS (WordPress or Joomla) login attempt.,attack,web_scan,inside,9
+wilson,wazuh:31509,CMS (WordPress or Joomla) login attempt.,benign,outside_attack_steps,outside,140
+wilson,wazuh:31509,CMS (WordPress or Joomla) login attempt.,unclear,,inside,2
+wilson,wazuh:31510,CMS (WordPress or Joomla) brute force attempt.,attack,web_scan,inside,1
+wilson,wazuh:31516,Suspicious URL access.,attack,web_scan,inside,461
+wilson,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,inside,16
+wilson,wazuh:52507,ClamAV database update,benign,during_attack_antivirus_update,outside,14
+wilson,wazuh:52507,ClamAV database update,benign,outside_attack_steps,outside,1122
+wilson,wazuh:5304,User successfully changed UID.,unclear,,inside,1
+wilson,wazuh:5402,Successful sudo to ROOT executed.,attack,privilege_escalation,inside,2
+wilson,wazuh:5402,Successful sudo to ROOT executed.,benign,outside_attack_steps,outside,2
+wilson,wazuh:5403,First time user executed sudo.,attack,privilege_escalation,inside,1
+wilson,wazuh:5403,First time user executed sudo.,benign,outside_attack_steps,outside,3
+wilson,wazuh:5501,PAM: Login session opened.,attack,privilege_escalation,inside,2
+wilson,wazuh:5501,PAM: Login session opened.,benign,outside_attack_steps,outside,31
+wilson,wazuh:5501,PAM: Login session opened.,unclear,,inside,2
+wilson,wazuh:5501,PAM: Login session opened.,unclear,,outside,4
+wilson,wazuh:5502,PAM: Login session closed.,attack,privilege_escalation,inside,2
+wilson,wazuh:5502,PAM: Login session closed.,benign,outside_attack_steps,outside,31
+wilson,wazuh:5503,PAM: User login failed.,benign,during_attack_user_mistypes_password,inside,1
+wilson,wazuh:5503,PAM: User login failed.,benign,during_attack_user_mistypes_password,outside,1
+wilson,wazuh:5503,PAM: User login failed.,benign,outside_attack_steps,outside,95
+wilson,wazuh:5551,PAM: Multiple failed logins in a small period of time.,benign,outside_attack_steps,outside,8
+wilson,wazuh:5706,sshd: insecure connection attempt (scan).,attack,service_probe,inside,8
+wilson,wazuh:5706,sshd: insecure connection attempt (scan).,unclear,,inside,1
+wilson,wazuh:5715,sshd: authentication success.,benign,outside_attack_steps,outside,13
+wilson,wazuh:5715,sshd: authentication success.,unclear,,outside,2
+wilson,wazuh:80730,Auditd: SELinux permission check.,benign,outside_attack_steps,outside,24
+wilson,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,inside,1785
+wilson,wazuh:9701,Dovecot Authentication Success.,benign,during_attack_usual_mail_login,outside,2787
+wilson,wazuh:9701,Dovecot Authentication Success.,benign,outside_attack_steps,outside,61896
+wilson,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,during_attack_user_mistypes_password,inside,3
+wilson,wazuh:9705,Dovecot Invalid User Login Attempt.,benign,outside_attack_steps,outside,157
+wilson,wazuh:9751,Dovecot brute force attack (multiple auth failures).,benign,outside_attack_steps,outside,5
