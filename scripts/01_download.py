@@ -16,10 +16,15 @@ EXPECTED_ALERTS = 2_655_821  # the count published on Zenodo
 
 
 def fetch(url: str, path: Path, tries: int = 12) -> None:
-    """Download with a timeout. After a stall it goes on from where it stopped."""
-    part = path.with_name(path.name + ".part")
-    for i in range(tries):
+    """Download with a timeout. After a stall it goes on from where it stopped.
+
+    Gives up after `tries` attempts in a row that bring nothing new.
+    """
+    part, i, before = path.with_name(path.name + ".part"), 0, -1
+    while i < tries:
         have = part.stat().st_size if part.exists() else 0
+        i = i + 1 if have == before else 0
+        before = have
         req = urllib.request.Request(url, headers={"User-Agent": "alert-triage-bench", "Range": f"bytes={have}-"})
         try:
             with urllib.request.urlopen(req, timeout=30) as r, part.open("ab" if r.status == 206 else "wb") as f:
@@ -34,7 +39,7 @@ def fetch(url: str, path: Path, tries: int = 12) -> None:
             if getattr(e, "code", None) == 416:  # already complete
                 part.rename(path)
                 return
-            print(f"  {path.name}: {e}; trying again ({i + 1} of {tries})", flush=True)
+            print(f"  {path.name}: {e}; going on from {have / 1e6:.0f} MB", flush=True)
             time.sleep(min(30, 2 * 2**i))
     sys.exit(f"could not download {url}")
 
